@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>I Don't Want to Wait - A Dawson's Creek Time Capsule</title>
+  <meta name="description" content="Browse every episode of Dawson's Creek, juxtaposed with the news and the world on the day it first aired.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1 class="site-title">I Don&rsquo;t Want to Wait</h1>
+      <p class="site-tagline">A Dawson&rsquo;s Creek time capsule &mdash; every episode, anchored in its moment.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="status" class="status" aria-live="polite">
+      <p>Loading episodes&hellip;</p>
+    </section>
+
+    <nav id="season-nav" class="season-nav" aria-label="Seasons" hidden></nav>
+
+    <section id="episode-grid" class="episode-grid" hidden></section>
+
+    <section id="empty-state" class="empty-state" hidden>
+      <h2>No episodes yet</h2>
+      <p>
+        Run the Wikipedia fetcher to populate the episode guide:
+      </p>
+      <pre><code>python scripts\fetch_episodes.py</code></pre>
+      <p class="muted">
+        See the project README for full setup instructions.
+      </p>
+    </section>
+
+    <!-- Detail panel for a selected episode -->
+    <aside id="episode-detail" class="episode-detail" hidden aria-labelledby="detail-title">
+      <button type="button" class="close" id="detail-close" aria-label="Close episode detail">&times;</button>
+      <div class="detail-body">
+        <p class="eyebrow" id="detail-season"></p>
+        <h2 id="detail-title"></h2>
+        <p class="detail-meta" id="detail-meta"></p>
+        <h3>Synopsis</h3>
+        <p id="detail-synopsis"></p>
+
+        <div class="panel panel-news" id="panel-news">
+          <h3>On this day</h3>
+          <div id="panel-news-body" class="panel-body">
+            <p class="muted">No headline loaded yet.</p>
+          </div>
+        </div>
+
+        <div class="panel panel-image" id="panel-image">
+          <h3>From the Smithsonian</h3>
+          <div id="panel-image-body" class="panel-body">
+            <p class="muted">No image loaded yet.</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p id="attribution" class="attribution"></p>
+      <p class="small">
+        This is a non-commercial fan project. Dawson&rsquo;s Creek and all related
+        trademarks are the property of their respective owners.
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

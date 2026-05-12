@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Secrets / API keys
+.env
+.env.local
+*.key
+secrets.json
+
+# OS / editor
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+# VS Code multi-root workspace file (machine-specific)
+*.code-workspace
+
+# Build / test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Local data cache (raw fetches; published data lives in docs/data/)
+data/raw/
+*.bak
+data/image_fetch_log.json
+
+# Local QA / spot-check spreadsheets (matches files like
+# "image_fetch_log check_20260512.xlsx" at the project root)
+image_fetch_log*.xlsx
+*check*.xlsx
