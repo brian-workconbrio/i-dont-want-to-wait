@@ -1,8 +1,11 @@
 # I Don't Want to Wait
+From Brian:
 
-A Dawson's Creek time capsule. Every episode, juxtaposed with the news of the
-day it first aired and a public-domain image from the same era &mdash; so each
-episode becomes a small window into that moment in time.
+1998 has been on my mind a lot. I learned from an internet post that you can reuse a calendar from that year in 2026 because the dates match up. Then there was the "Iris" meme. In springtime, I pumped myself up with "Ray of Light," released by Madona in 1998. <em>Dawson's Creek</em> first aired the same year. To learn how to work with Claude, Git, Github,Python, and public APIs, I decided to focus on a topic I'm interested in!
+
+This project creates a <em>Dawson's Creek</em> time capsule. It pulls synopses of every episode from Wikipedia, juxtaposes it with news from the episode's initial air date (sourced from <em>The New York Times</em>),and for a little visual stimulation, displays a public-domain image from The Smithsonian Open Access Collection loosely inspired by the episode title.
+
+From Claude:
 
 **Status:** v1 &mdash; episode browser working, with News (NYT Archive) and
 Image (Smithsonian Open Access) panels wired up via the fetcher scripts.
@@ -64,7 +67,7 @@ attribution stays accurate even if you turn a fetcher off.
 1. Clone the repo and `cd` into it:
 
    ```powershell
-   git clone https://github.com/<your-username>/i-dont-want-to-wait.git
+   git clone https://github.com/brian-workconbrio/i-dont-want-to-wait.git
    cd i-dont-want-to-wait
    ```
 
