@@ -33,6 +33,9 @@ Desktop.ini
 # VS Code multi-root workspace file (machine-specific)
 *.code-workspace
 
+# Claude Code preview-server config (machine-specific tooling)
+.claude/launch.json
+
 # Build / test artifacts
 .pytest_cache/
 .coverage
