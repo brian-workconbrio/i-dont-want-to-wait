@@ -37,7 +37,7 @@ FIXTURE = """
         <td class="summary">&quot;Pilot&quot;</td>
         <td>Steve Miner</td>
         <td>Kevin Williamson</td>
-        <td><span class="bday dtstart published updated">1998-01-20</span>January 20, 1998</td>
+        <td><span style="white-space:nowrap">January 20, 1998<span style="display:none">(<span class="bday dtstart published updated">1998-01-20</span>)</span></span></td>
         <td>101</td>
       </tr>
       <tr class="expand-child">
@@ -91,6 +91,7 @@ def run() -> int:
     ep2 = episodes[1]
     assert ep2["title"] == "Dance", ep2
     assert ep2["air_date"] == "1998-01-27", ep2
+    assert ep2["air_date_display"] == "January 27, 1998", ep2
     assert "school dance" in ep2["synopsis"].lower(), ep2
 
     print("OK - parser produced expected output for fixture")

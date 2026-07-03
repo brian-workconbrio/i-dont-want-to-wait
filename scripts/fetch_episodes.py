@@ -113,9 +113,19 @@ def extract_display_date(cell):
     if cell is None:
         return ""
     clone = BeautifulSoup(str(cell), "html.parser")
-    for hidden in clone.select("span.bday"):
-        hidden.decompose()
-    return clean_text(clone)
+    # Wikipedia wraps the machine-readable ISO date in a hidden microformat
+    # span, e.g.:
+    #   January 20, 1998<span style="display:none">(<span class="bday">
+    #   1998-01-20</span>)</span>
+    # Removing only the .bday span leaves the wrapper's "( )" behind, so drop
+    # the whole hidden wrapper when there is one, else the bare span.
+    for bday in clone.select("span.bday"):
+        parent = bday.parent
+        style = (parent.get("style") or "").replace(" ", "").lower() if parent else ""
+        (parent if "display:none" in style else bday).decompose()
+    # Safety net: collapse any leftover empty parenthetical.
+    text = re.sub(r"\(\s*\)", "", clean_text(clone))
+    return re.sub(r"\s+", " ", text).strip()
 
 
 def parse_episode_row(row, columns):

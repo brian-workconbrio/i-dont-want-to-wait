@@ -5,13 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>I Don't Want to Wait - A Dawson's Creek Time Capsule</title>
   <meta name="description" content="Browse every episode of Dawson's Creek, juxtaposed with the news and the world on the day it first aired.">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
   <header class="site-header">
     <div class="wrap">
+      <p class="site-eyebrow"><span class="blink">&#9733;</span> A fan time capsule and AI Learning Project <span class="blink">&#9733;</span></p>
       <h1 class="site-title">I Don&rsquo;t Want to Wait</h1>
-      <p class="site-tagline">A Dawson&rsquo;s Creek time capsule &mdash; every episode, anchored in its moment.</p>
+      <p class="site-tagline">A Dawson&rsquo;s Creek time capsule</p>
+      <div class="site-marquee" aria-hidden="true">
+        <div class="site-marquee-track">
+          &#10022; Now browsing all 6 seasons &#10022; The news of each air date &#10022; A public-domain picture for every episode &#10022;&nbsp;
+        </div>
+      </div>
     </div>
   </header>
 
@@ -20,7 +26,24 @@
       <p>Loading episodes&hellip;</p>
     </section>
 
+    <div id="controls" class="controls" hidden>
+      <div class="search-field">
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          placeholder="Search titles and synopses&hellip;"
+          aria-label="Search episodes by title or synopsis"
+          autocomplete="off"
+          spellcheck="false"
+        >
+        <button type="button" id="search-clear" class="search-clear" aria-label="Clear search" hidden>&times;</button>
+      </div>
+    </div>
+
     <nav id="season-nav" class="season-nav" aria-label="Seasons" hidden></nav>
+
+    <p id="results-info" class="results-info" aria-live="polite" hidden></p>
 
     <section id="episode-grid" class="episode-grid" hidden></section>
 
@@ -35,9 +58,15 @@
       </p>
     </section>
 
-    <!-- Detail panel for a selected episode -->
-    <aside id="episode-detail" class="episode-detail" hidden aria-labelledby="detail-title">
-      <button type="button" class="close" id="detail-close" aria-label="Close episode detail">&times;</button>
+    <!-- Dimmed backdrop behind the detail "window" -->
+    <div id="detail-overlay" class="detail-overlay" hidden></div>
+
+    <!-- Detail panel for a selected episode, styled like a period pop-up window -->
+    <aside id="episode-detail" class="episode-detail" role="dialog" hidden aria-labelledby="detail-title">
+      <div class="detail-titlebar">
+        <span class="detail-titlebar-text">Episode Details</span>
+        <button type="button" class="close" id="detail-close" aria-label="Close episode detail">&times;</button>
+      </div>
       <div class="detail-body">
         <p class="eyebrow" id="detail-season"></p>
         <h2 id="detail-title"></h2>
@@ -46,7 +75,7 @@
         <p id="detail-synopsis"></p>
 
         <div class="panel panel-news" id="panel-news">
-          <h3>On this day</h3>
+          <h3>On this day from the New York Times</h3>
           <div id="panel-news-body" class="panel-body">
             <p class="muted">No headline loaded yet.</p>
           </div>
@@ -69,9 +98,12 @@
         This is a non-commercial fan project. Dawson&rsquo;s Creek and all related
         trademarks are the property of their respective owners.
       </p>
+      <p class="footer-badges">
+        <span class="badge">Your visit no. <span class="hit-counter" id="hit-counter">000000</span></span>
+      </p>
     </div>
   </footer>
 
-  <script src="app.js"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>

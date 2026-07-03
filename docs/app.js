@@ -11,10 +11,15 @@
 
   const els = {
     status: document.getElementById("status"),
+    controls: document.getElementById("controls"),
+    searchInput: document.getElementById("search-input"),
+    searchClear: document.getElementById("search-clear"),
+    resultsInfo: document.getElementById("results-info"),
     nav: document.getElementById("season-nav"),
     grid: document.getElementById("episode-grid"),
     empty: document.getElementById("empty-state"),
     detail: document.getElementById("episode-detail"),
+    overlay: document.getElementById("detail-overlay"),
     detailClose: document.getElementById("detail-close"),
     detailSeason: document.getElementById("detail-season"),
     detailTitle: document.getElementById("detail-title"),
@@ -23,11 +28,13 @@
     newsBody: document.getElementById("panel-news-body"),
     imageBody: document.getElementById("panel-image-body"),
     attribution: document.getElementById("attribution"),
+    hitCounter: document.getElementById("hit-counter"),
   };
 
   const state = {
     data: null,
     activeSeason: null,
+    query: "",
   };
 
   function setStatus(message) {
@@ -82,37 +89,113 @@
     els.nav.hidden = seasons.length === 0;
   }
 
-  function selectSeason(seasonNumber) {
-    state.activeSeason = seasonNumber;
+  function highlightSeason(seasonNumber) {
     els.nav.querySelectorAll("button").forEach((btn) => {
       const isActive = Number(btn.dataset.season) === seasonNumber;
       btn.setAttribute("aria-current", isActive ? "true" : "false");
     });
-    const season = state.data.seasons.find((s) => s.season === seasonNumber);
-    renderEpisodeGrid(season ? season.episodes : [], seasonNumber);
+  }
+
+  function selectSeason(seasonNumber) {
+    state.activeSeason = seasonNumber;
+    clearSearch();
+    highlightSeason(seasonNumber);
+    renderActiveSeason();
+  }
+
+  function renderActiveSeason() {
+    els.resultsInfo.hidden = true;
+    const season = state.data.seasons.find((s) => s.season === state.activeSeason);
+    const entries = (season ? season.episodes : []).map((ep) => ({
+      episode: ep,
+      season: state.activeSeason,
+    }));
+    renderEpisodeGrid(entries, "");
+  }
+
+  // ---------- Search ----------
+
+  function searchEpisodes(query) {
+    const entries = [];
+    (state.data.seasons || []).forEach((season) => {
+      (season.episodes || []).forEach((ep) => {
+        const haystack = `${ep.title || ""} ${ep.synopsis || ""}`.toLowerCase();
+        if (haystack.includes(query)) {
+          entries.push({ episode: ep, season: season.season });
+        }
+      });
+    });
+    return entries;
+  }
+
+  function onSearchInput() {
+    const raw = els.searchInput.value;
+    state.query = raw;
+    const query = raw.trim().toLowerCase();
+    els.searchClear.hidden = query === "";
+
+    if (!query) {
+      highlightSeason(state.activeSeason);
+      renderActiveSeason();
+      return;
+    }
+
+    // Results span every season, so no single season tab is "current."
+    highlightSeason(null);
+    const entries = searchEpisodes(query);
+    renderEpisodeGrid(entries, query);
+    renderResultsInfo(entries.length, raw.trim());
+  }
+
+  function renderResultsInfo(count, term) {
+    els.resultsInfo.hidden = false;
+    const noun = count === 1 ? "episode" : "episodes";
+    els.resultsInfo.innerHTML = count
+      ? `${count} ${noun} matching &ldquo;${escapeHtml(term)}&rdquo;`
+      : `No episodes match &ldquo;${escapeHtml(term)}&rdquo;. Try another word.`;
+  }
+
+  function clearSearch() {
+    state.query = "";
+    els.searchInput.value = "";
+    els.searchClear.hidden = true;
+    els.resultsInfo.hidden = true;
   }
 
   // ---------- Episode grid ----------
 
-  function renderEpisodeGrid(episodes, seasonNumber) {
+  function highlight(text, query) {
+    const safe = escapeHtml(text);
+    if (!query) return safe;
+    // Match against the escaped text using an escaped-then-regex-safe query so
+    // highlighting can never inject markup.
+    const needle = escapeHtml(query).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    try {
+      return safe.replace(new RegExp(`(${needle})`, "gi"), "<mark>$1</mark>");
+    } catch (e) {
+      return safe;
+    }
+  }
+
+  function renderEpisodeGrid(entries, query) {
     els.grid.innerHTML = "";
-    if (!episodes.length) {
+    if (!entries.length) {
       els.grid.hidden = true;
       return;
     }
     els.grid.hidden = false;
-    episodes.forEach((ep) => {
+    entries.forEach(({ episode: ep, season }) => {
       const card = document.createElement("button");
       card.type = "button";
       card.className = "episode-card";
       const epNum = String(ep.no_in_season || "").padStart(2, "0");
-      const sNum = String(seasonNumber).padStart(2, "0");
+      const sNum = String(season).padStart(2, "0");
       card.innerHTML = `
         <span class="ep-number">S${sNum} &middot; E${epNum}</span>
-        <h3 class="ep-title">${escapeHtml(ep.title || "Untitled")}</h3>
+        <h3 class="ep-title">${highlight(ep.title || "Untitled", query)}</h3>
         <span class="ep-airdate">${escapeHtml(ep.air_date_display || "")}</span>
       `;
-      card.addEventListener("click", () => showEpisodeDetail(ep, seasonNumber));
+      card.addEventListener("click", () => showEpisodeDetail(ep, season));
       els.grid.appendChild(card);
     });
   }
@@ -135,7 +218,10 @@
     renderNewsPanel(ep);
     renderImagePanel(ep);
 
+    els.overlay.hidden = false;
     els.detail.hidden = false;
+    document.body.classList.add("detail-open");
+    els.detail.scrollTop = 0;
     els.detailClose.focus();
   }
 
@@ -187,16 +273,52 @@
     `;
   }
 
+  // ---------- Hit counter ----------
+
+  // A genuine global visitor count needs a backend; on static hosting the
+  // honest "functional" version counts this browser's own visits via
+  // localStorage. Seeded so a first-ever visit reads 001998.
+  function initHitCounter() {
+    if (!els.hitCounter) return;
+    const KEY = "idwtw_visits";
+    let visits;
+    try {
+      visits = (parseInt(localStorage.getItem(KEY), 10) || 0) + 1;
+      localStorage.setItem(KEY, String(visits));
+    } catch (e) {
+      visits = 1; // storage blocked (e.g. private mode) - still show a number.
+    }
+    els.hitCounter.textContent = String(1997 + visits).padStart(6, "0");
+  }
+
   function hideDetail() {
     els.detail.hidden = true;
+    els.overlay.hidden = true;
+    document.body.classList.remove("detail-open");
   }
 
   // ---------- Boot ----------
 
   async function init() {
+    initHitCounter();
     els.detailClose.addEventListener("click", hideDetail);
+    els.overlay.addEventListener("click", hideDetail);
+    els.searchInput.addEventListener("input", onSearchInput);
+    els.searchClear.addEventListener("click", () => {
+      clearSearch();
+      highlightSeason(state.activeSeason);
+      renderActiveSeason();
+      els.searchInput.focus();
+    });
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && !els.detail.hidden) hideDetail();
+      if (e.key !== "Escape") return;
+      if (!els.detail.hidden) {
+        hideDetail();
+      } else if (state.query.trim()) {
+        clearSearch();
+        highlightSeason(state.activeSeason);
+        renderActiveSeason();
+      }
     });
 
     try {
@@ -220,6 +342,7 @@
       return;
     }
 
+    els.controls.hidden = false;
     renderSeasonNav(seasons);
     selectSeason(seasons[0].season);
   }
