@@ -201,8 +201,8 @@ steer the results.
       each air date and render it in the "On this day" panel.
 - [x] Smithsonian Open Access image lookup, keyed off the episode title,
       with a tiered art-museum query and a themed fallback pool.
-- [ ] Polish the front-end design.
-- [ ] Client-side search across episode titles + synopses.
+- [x] Polish the front-end design.
+- [x] Client-side search across episode titles + synopses.
 - [ ] Character guide.
 - [ ] Optional map panel for the Capeside-inspired filming locations.
 
