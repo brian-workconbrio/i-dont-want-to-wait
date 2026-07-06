@@ -21,6 +21,9 @@ by date (most recent first).
   data and attribution merged in by `fetch_news.py` / `fetch_images.py`. The
   fetcher now carries forward the `news`, `image`, and `sources` data from any
   existing file, matched by `(season, title)`.
+- **Restored full Smithsonian image coverage.** A stale intermediate restore
+  had left only 53 of 127 episodes with an image; recovered the complete set
+  from history so every episode again has one (127/127).
 
 ### Added
 - An "About This Project" link in the footer, pointing to the repository

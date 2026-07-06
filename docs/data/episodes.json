@@ -446,7 +446,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Landscape (possibly of Staten Island, New York)",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1986.65.155_1-000001_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=25299",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of Herbert Waide Hemphill, Jr. and museum purchase made possible by Ralph Cross Johnson",
+            "keyword": "Crossroads",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 16,
@@ -468,7 +476,15 @@
             "news_desk": "Sports Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Wall painting with alternate suggestions",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-9DAEFB18CF872-000001_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/62797",
+            "unit": "CHNDM",
+            "credit": "Museum purchase through gift of various donors and from Eleanor G. Hewitt Fund",
+            "keyword": "Alternative",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 17,
@@ -490,7 +506,15 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Study of a Bowing Man (Christopher Columbus)",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-2937245E11F22-000001_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/43236",
+            "unit": "CHNDM",
+            "credit": "",
+            "keyword": "Return",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 18,
@@ -541,7 +565,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Children; Verso: Children and Bacchantes (?)",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-47F31477E3122-000001_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/58225",
+            "unit": "CHNDM",
+            "credit": "Bequest of Erskine Hewitt",
+            "keyword": "Dance",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 20,
@@ -563,7 +595,15 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Housatonic Valley",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1975.93.2_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=25756",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of Julian and Carl von der Lancken",
+            "keyword": "Massachusetts",
+            "keyword_source": "fallback"
+          }
         },
         {
           "no_overall": 21,
@@ -643,7 +683,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "John Wesley Jarvis",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1962.1.1_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=11087",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Museum purchase",
+            "keyword": "Behavior",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 24,
@@ -665,7 +713,15 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "May Flowers",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1911.6.1_2_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=5900",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of William T. Evans",
+            "keyword": "Wrote",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 25,
@@ -687,7 +743,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Robert Edwin Peary",
+            "image_url": "https://ids.si.edu/ids/download?id=NPG-NPG_93_353Peary-000003_screen",
+            "source_url": "https://npg.si.edu/object/npg_NPG.93.353",
+            "unit": "NPG",
+            "credit": "National Portrait Gallery, Smithsonian Institution",
+            "keyword": "Uncharted",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 26,
@@ -709,7 +773,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Fish Decoy",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1999.67.21_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=39123",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of Alastair B. Martin",
+            "keyword": "Leading",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 27,
@@ -731,7 +803,15 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Pleated fan and case",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-1953-143-2oMattFlynn_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/107568",
+            "unit": "CHNDM",
+            "credit": "Gift of Mrs. Max Farrand",
+            "keyword": "Not",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 28,
@@ -782,7 +862,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Still Life with Fruit and Flowers",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1979.148_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=6394",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Museum purchase",
+            "keyword": "Careful",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 30,
@@ -804,7 +892,15 @@
             "news_desk": "Business/Financial Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Village on the Río Magdalena, Colombia",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-22380_02-000001_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22380",
+            "unit": "CHNDM",
+            "credit": "Gift of Louis P. Church",
+            "keyword": "shore",
+            "keyword_source": "fallback"
+          }
         },
         {
           "no_overall": 31,
@@ -855,7 +951,15 @@
             "news_desk": "Sports Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Daniel Morgan",
+            "image_url": "https://ids.si.edu/ids/download?id=NPG-NPG_2001_3Morgan-000002_screen",
+            "source_url": "https://npg.si.edu/object/npg_NPG.2001.3",
+            "unit": "NPG",
+            "credit": "National Portrait Gallery, Smithsonian Institution",
+            "keyword": "Morgan",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 33,
@@ -877,7 +981,15 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Florizel and Perdita",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1929.6.94_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=21445",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of John Gellatly",
+            "keyword": "Reunited",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 34,
@@ -899,7 +1011,15 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Sidewall",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-1953-156-8-aMattFlynn_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/107675",
+            "unit": "CHNDM",
+            "credit": "Gift of Franklin D. Roosevelt Library",
+            "keyword": "Changes",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 35,
@@ -955,7 +1075,15 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Allegorial Painting; Head of the Virgin",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-5A63523456422-000001_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/68324",
+            "unit": "CHNDM",
+            "credit": "Museum purchase through gift of various donors and from Eleanor G. Hewitt Fund",
+            "keyword": "Virgin",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 37,
@@ -1035,7 +1163,15 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Alla Nazimova",
+            "image_url": "https://ids.si.edu/ids/download?id=NPG-NPG_86_142Nazimova_d1_screen",
+            "source_url": "https://npg.si.edu/object/npg_NPG.86.142",
+            "unit": "NPG",
+            "credit": "National Portrait Gallery, Smithsonian Institution; gift of Val E. Lewton",
+            "keyword": "Movies",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 40,
@@ -1057,7 +1193,15 @@
             "news_desk": "Business/Financial Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Sidewall",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-141920_01-000001_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/141920",
+            "unit": "CHNDM",
+            "credit": "Gift of Harvey Smith",
+            "keyword": "Indian",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 41,
@@ -1079,7 +1223,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Plate, from the \"The Secret Village of Mice\" Set",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-196624_01-000001_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/196624",
+            "unit": "CHNDM",
+            "credit": "Museum purchase through bequest of Dona Guimaraes and from Decorative Arts Association Acquisition Fund",
+            "keyword": "Secrets",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 42,
@@ -1101,7 +1253,15 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Evening Tones",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-2002.24_3_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=71479",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of James F. Dicke II and museum purchase made possible by the American Art Forum, the Julia D. Strong Endowment and the Luisita L. and Franz H. Denghausen Endowment",
+            "keyword": "Escape",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 43,
@@ -1210,7 +1370,15 @@
             "news_desk": "Sports Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Employment of Negroes in Agriculture",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1964.1.183_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=20876",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Transfer from the U.S. Department of Labor",
+            "keyword": "Barefoot",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 47,
@@ -1290,7 +1458,15 @@
             "news_desk": "Business/Financial Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Valentine Mott",
+            "image_url": "https://ids.si.edu/ids/download?id=NPG-NPG_98_3_screen",
+            "source_url": "https://npg.si.edu/object/npg_NPG.98.3",
+            "unit": "NPG",
+            "credit": "National Portrait Gallery, Smithsonian Institution",
+            "keyword": "Valentine's",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 50,
@@ -1312,7 +1488,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Meditation",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1965.14.9_2_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=10044",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of Emily Dorothy Ammann",
+            "keyword": "Punishment",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 51,
@@ -1334,7 +1518,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Ewer",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-1919-24-92EllenMcDermott_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/24397",
+            "unit": "CHNDM",
+            "credit": "Gift of Rodman Wanamaker",
+            "keyword": "Green",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 52,
@@ -1385,7 +1577,15 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Wicker rocking chair from Shearer Cottage",
+            "image_url": "https://ids.si.edu/ids/download?id=NMAAHC-2012_2_4_5001_screen",
+            "source_url": "https://nmaahc.si.edu/object/nmaahc_2012.2.4",
+            "unit": "NMAAHC",
+            "credit": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of Shearer Cottage",
+            "keyword": "rocking chair",
+            "keyword_source": "fallback"
+          }
         },
         {
           "no_overall": 54,
@@ -1436,7 +1636,15 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "William Wirt",
+            "image_url": "https://ids.si.edu/ids/download?id=NPG-NPG_89_11_screen",
+            "source_url": "https://npg.si.edu/object/npg_NPG.89.11",
+            "unit": "NPG",
+            "credit": "National Portrait Gallery, Smithsonian Institution",
+            "keyword": "Longest",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 56,
@@ -1487,7 +1695,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Housatonic Valley",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1975.93.2_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=25756",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of Julian and Carl von der Lancken",
+            "keyword": "Massachusetts",
+            "keyword_source": "fallback"
+          }
         },
         {
           "no_overall": 58,
@@ -1509,7 +1725,15 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Niagara Falls",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1929.6.67_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=11098",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of John Gellatly",
+            "keyword": "True",
+            "keyword_source": "title"
+          }
         }
       ]
     },
@@ -1623,7 +1847,15 @@
             "news_desk": "Sports Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Steps",
+            "image_url": "https://ids.si.edu/ids/download?id=HMSG-78.63-000001_screen",
+            "source_url": "https://hirshhorn.si.edu/collection/artwork/?edanUrl=edanmdm:hmsg_78.63",
+            "unit": "HMSG",
+            "credit": "Hirshhorn Museum and Sculpture Garden, Smithsonian Institution, Washington, DC, Gift of Dr. and Mrs. John Gedo, 1978",
+            "keyword": "Future",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 63,
@@ -1645,7 +1877,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Túnk-aht-óh-ye, Thunderer, a Boy, and Wun-pán-to-mee, White Weasel, a Girl",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1985.66.66-67_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=4415",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr.",
+            "keyword": "Family",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 64,
@@ -1754,7 +1994,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Ko-rak-koo-kiss, a Towoccono Warrior",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1985.66.248931_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=22855",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of the Misses Henry",
+            "keyword": "Kiss",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 68,
@@ -1776,7 +2024,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Patchwork cover",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-1980-31-4MattFlynn_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/163254",
+            "unit": "CHNDM",
+            "credit": "Gift of Mr. and Mrs. Stephen Smith",
+            "keyword": "Reliance",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 69,
@@ -1798,7 +2054,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Elk-Foot of the Taos Tribe",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1910.9.5_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=5829",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of William T. Evans",
+            "keyword": "Tao",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 70,
@@ -1820,7 +2084,15 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Hól-te-mál-te-téz-te-néek-ee, Sam Perryman",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1985.66.289_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=4342",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr.",
+            "keyword": "Te",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 71,
@@ -1842,7 +2114,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "King Cophetua and the Beggar Maid",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1929.6.99_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=21450",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of John Gellatly",
+            "keyword": "Hopeless",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 72,
@@ -1864,7 +2144,15 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Pleated fan",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-1931-6-118MattFlynn_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/47270",
+            "unit": "CHNDM",
+            "credit": "Bequest of Sarah Cooper Hewitt",
+            "keyword": "Winter's",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 73,
@@ -2002,7 +2290,15 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Button with Painted Lady and Dog",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-8EC3A5C733482_02_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/279621",
+            "unit": "CHNDM",
+            "credit": "",
+            "keyword": "Late",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 78,
@@ -2024,7 +2320,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Pauline Morton Sabin",
+            "image_url": "https://ids.si.edu/ids/download?id=NPG-NPG_2017_57_screen",
+            "source_url": "https://npg.si.edu/object/npg_NPG.2017.57",
+            "unit": "NPG",
+            "credit": "National Portrait Gallery, Smithsonian Institution; gift of her granddaughter, Sheila Morton Smith Cochran",
+            "keyword": "marina",
+            "keyword_source": "fallback"
+          }
         },
         {
           "no_overall": 79,
@@ -2138,7 +2442,15 @@
             "news_desk": "Business/Financial Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "John Singleton Copley Self-Portrait",
+            "image_url": "https://ids.si.edu/ids/download?id=NPG-NPG_77_22-000001_screen",
+            "source_url": "https://npg.si.edu/object/npg_NPG.77.22",
+            "unit": "NPG",
+            "credit": "National Portrait Gallery, Smithsonian Institution; gift of the Morris and Gwendolyn Cafritz Foundation with matching funds from the Smithsonian Institution; frame conserved with funds from the Smithsonian Women's Committee",
+            "keyword": "Bostonians",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 83,
@@ -2160,7 +2472,15 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Third Architectural Model for \"The Gates of Hell\"",
+            "image_url": "https://ids.si.edu/ids/download?id=HMSG-74.168-000001_screen",
+            "source_url": "https://hirshhorn.si.edu/collection/artwork/?edanUrl=edanmdm:hmsg_74.168",
+            "unit": "HMSG",
+            "credit": "Hirshhorn Museum and Sculpture Garden, Smithsonian Institution, Washington, DC, Gift of Joseph H. Hirshhorn, 1974",
+            "keyword": "Weekend",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 84,
@@ -2182,7 +2502,15 @@
             "news_desk": "The Arts/Cultural Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Tramp Steamer",
+            "image_url": "https://ids.si.edu/ids/download?id=HMSG-HMSG_19662508_20240709_001_screen",
+            "source_url": "https://hirshhorn.si.edu/collection/artwork/?edanUrl=edanmdm:hmsg_66.2508",
+            "unit": "HMSG",
+            "credit": "Hirshhorn Museum and Sculpture Garden, Smithsonian Institution, Washington, DC, Gift of Joseph H. Hirshhorn, 1966",
+            "keyword": "Revisited",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 85,
@@ -2291,7 +2619,15 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Storm King on the Hudson",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1929.6.20_4_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=5183",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of John Gellatly",
+            "keyword": "sailboat",
+            "keyword_source": "fallback"
+          }
         },
         {
           "no_overall": 89,
@@ -2342,7 +2678,15 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Pleated fan",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-1931-6-125oMattFlynn_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/47275",
+            "unit": "CHNDM",
+            "credit": "Bequest of Sarah Cooper Hewitt",
+            "keyword": "Stories",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 91,
@@ -2364,7 +2708,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Portraits of a Grizzly Bear and Mouse, Life Size",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1985.66.603_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=4322",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr.",
+            "keyword": "Destruction",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 92,
@@ -2386,7 +2738,15 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Bassin de Neptune, Versailles",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1974.69.18_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=1707",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Transfer from Cooper-Hewitt Museum of Decorative Arts and Design, Smithsonian Institution",
+            "keyword": "Something",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 93,
@@ -2408,7 +2768,15 @@
             "news_desk": "Business/Financial Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Sewing cabinet",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-5B90F9F95AA22-000001_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/41924",
+            "unit": "CHNDM",
+            "credit": "Bequest of Mrs. John Innes Kane",
+            "keyword": "Arrangements",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 94,
@@ -2430,7 +2798,15 @@
             "news_desk": "Business/Financial Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Bassin de Neptune, Versailles",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1974.69.18_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=1707",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Transfer from Cooper-Hewitt Museum of Decorative Arts and Design, Smithsonian Institution",
+            "keyword": "Something",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 95,
@@ -2481,7 +2857,15 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Robert Hooper",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-2006.12.1_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=74789",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of Diane and Norman Bernstein",
+            "keyword": "Downtown",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 97,
@@ -2503,7 +2887,15 @@
             "news_desk": "Business/Financial Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "View of the Picture Gallery at the Château d'Eu (Vue de la Galerie au Château d'Eu)",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-CHP6009_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/229931",
+            "unit": "CHNDM",
+            "credit": "Thaw Collection",
+            "keyword": "Lonely",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 98,
@@ -2525,7 +2917,15 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Between Lausanne and Vevey, Above the Highway",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1988.95_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=23445",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of Madame Jeanne T. Strong",
+            "keyword": "Highway",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 99,
@@ -2547,7 +2947,15 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Man with Cigarette",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1952.13.45_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=1258",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of Laura Dreyfus Barney and Natalie Clifford Barney in memory of their mother, Alice Pike Barney",
+            "keyword": "Cigarette",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 100,
@@ -2569,7 +2977,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Sidewall",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-1903-11-15MattFlynn_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/12484",
+            "unit": "CHNDM",
+            "credit": "Gift of Sarah Cooper Hewitt",
+            "keyword": "Light",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 101,
@@ -2591,7 +3007,15 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Oó-je-en-á-he-a, Woman Who Lives in a Bear's Den",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1985.66.166_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=4476",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr.",
+            "keyword": "Separate",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 102,
@@ -2613,7 +3037,15 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Sketchbook Page, Folio 95: Three Paintings after Giulio Romano; Verso: Lion and Eagle",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-0D865AA3934E2-000001_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/7835",
+            "unit": "CHNDM",
+            "credit": "Museum purchase through gift of various donors",
+            "keyword": "After",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 103,
@@ -2635,7 +3067,15 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "The Birches of the Catskills",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1967.144_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=27658",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of William Katzenbach",
+            "keyword": "New England",
+            "keyword_source": "fallback"
+          }
         },
         {
           "no_overall": 104,
@@ -2657,7 +3097,15 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Beaker with Water Birds (One of a Pair)",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-B056EC3EEE692-000001_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/194941",
+            "unit": "CHNDM",
+            "credit": "Gift of Wendy Vanderbilt Lehman",
+            "keyword": "Swan",
+            "keyword_source": "title"
+          }
         }
       ]
     },
@@ -2684,7 +3132,15 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Letter of marriage consent to Florian Cox from John A. Cox",
+            "image_url": "https://ids.si.edu/ids/download?id=NMAAHC-2012_46_9_2_001_screen",
+            "source_url": "https://nmaahc.si.edu/object/nmaahc_2012.46.9.2",
+            "unit": "NMAAHC",
+            "credit": "Collection of the Smithsonian National Museum of African American History and Culture",
+            "keyword": "Alright",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 106,
@@ -2706,7 +3162,15 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Urn",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-8B1A5DBD658A2-000001_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/17912",
+            "unit": "CHNDM",
+            "credit": "From the Collection of Léon Decloux.??? Given y the Council for the Museum",
+            "keyword": "Remains",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 107,
@@ -2728,7 +3192,15 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Anson Greene Phelps",
+            "image_url": "https://ids.si.edu/ids/download?id=NPG-NPG_71_42_screen",
+            "source_url": "https://npg.si.edu/object/npg_NPG.71.42",
+            "unit": "NPG",
+            "credit": "National Portrait Gallery, Smithsonian Institution; gift of the Phelps Dodge Foundation",
+            "keyword": "Importance",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 108,
@@ -2750,7 +3222,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Buffalo Chase, a Single Death",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1985.66.408_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=3952",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr.",
+            "keyword": "Instant",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 109,
@@ -2801,7 +3281,15 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Haystacks",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1983.95.214_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=23658",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of Irwin M. Sparr",
+            "keyword": "Living",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 111,
@@ -2852,7 +3340,15 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Untitled (Spiderweb and Daisies)",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1983.83.25_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=3391",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Bequest of Carolann Smurthwaite in memory of her mother, Caroline Atherton Connell Smurthwaite",
+            "keyword": "Spiderwebs",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 113,
@@ -2903,7 +3399,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Cape Cod, Sand Dune",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1965.14.1_2_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=10042",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of Emily Dorothy Ammann",
+            "keyword": "Cape Cod",
+            "keyword_source": "fallback"
+          }
         },
         {
           "no_overall": 115,
@@ -2925,7 +3429,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Carte-de-visite of a Freedmen's School with students and teachers",
+            "image_url": "https://ids.si.edu/ids/download?id=NMAAHC-2020_10_9_2_001_screen",
+            "source_url": "https://nmaahc.si.edu/object/nmaahc_2020.10.9.2",
+            "unit": "NMAAHC",
+            "credit": "Collection of the Smithsonian National Museum of African American History and Culture",
+            "keyword": "Days",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 116,
@@ -2947,7 +3459,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Title of the Seventh Set of \"Suite des Fragmens\"",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-392C382F2E462-000001_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/28437",
+            "unit": "CHNDM",
+            "credit": "Purchased for the Museum by the Advisory Council",
+            "keyword": "Right",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 117,
@@ -2998,7 +3518,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Seconnet Point, Rhode Island",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1967.142.1_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=27661",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, L.E. Katzenbach Fund",
+            "keyword": "Clean",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 119,
@@ -3020,7 +3548,15 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Chimarrhis cymosa Jacq.",
+            "image_url": "https://ids.si.edu/ids/download?id=NMNH-00793973_screen",
+            "source_url": "http://n2t.net/ark:/65665/367d130ba-1bbd-43f5-954b-298c0f9c64a8",
+            "unit": "NMNHBOTANY",
+            "credit": "",
+            "keyword": "Castaways",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 120,
@@ -3042,7 +3578,15 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Textile",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-CH6090_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/210827",
+            "unit": "CHNDM",
+            "credit": "Museum purchase from Smithsonian Institution Collections Acquisition Program, General Acquisitions Endowment, General Acquisition and Textile Funds, Sarah Cooper-Hewitt, Pauline Cooper-Noyes, and Au Panier Fleuri Funds and through gifts of Mrs. John Innes Kane, L'Antiquaire, Inc., Anonymous Donor, Mrs. Cecil Sherman Baker, McMillen, Inc., Miss Elinor Merrell, J.P. Morgan, and through bequest of Mrs. Josephine Howell",
+            "keyword": "Then",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 121,
@@ -3064,7 +3608,15 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Texan Bull Pulled Down by Jaguars",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1895.10.6_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=13559",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of the artist",
+            "keyword": "Violence",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 122,
@@ -3086,7 +3638,15 @@
             "news_desk": "Business/Financial Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Zeuxis painting Helen",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-9320_03-000001_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/9320",
+            "unit": "CHNDM",
+            "credit": "Museum purchase through gift of various donors",
+            "keyword": "Bites",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 123,
@@ -3137,7 +3697,15 @@
             "news_desk": "Business/Financial Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Design for a Painted Porcelain Plate, Le Poisson (Pisces) from Le Zodiaque Travesti (The Farcical Zodiac) Service",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-F18D295B7D612-000001_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/191021",
+            "unit": "CHNDM",
+            "credit": "Museum purchase through gift of James Amster",
+            "keyword": "Catch",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 125,
@@ -3159,7 +3727,15 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "On the Beach at Long Branch – The Children's Hour",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-45A2DD35DF022-000001_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/96713",
+            "unit": "CHNDM",
+            "credit": "Gift of John Goldsmith Phillips, Jr.",
+            "keyword": "Goodbye",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": 126,
@@ -3181,7 +3757,15 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "The Pilgrim of the Cross at the End of His Journey (study for series, The Cross and the World)",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1965.10_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=5078",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Museum purchase",
+            "keyword": "Redemption",
+            "keyword_source": "title"
+          }
         },
         {
           "no_overall": "127–128",
@@ -3203,7 +3787,15 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": null
+          "image": {
+            "title": "Gateway, Tangier",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1983.95.190_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=23655",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Gift of Mr. and Mrs. Norman Robbins",
+            "keyword": "Things",
+            "keyword_source": "title"
+          }
         }
       ]
     }
