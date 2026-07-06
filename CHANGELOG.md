@@ -23,6 +23,8 @@ by date (most recent first).
   existing file, matched by `(season, title)`.
 
 ### Added
+- An "About This Project" link in the footer, pointing to the repository
+  README on GitHub (in preparation for the GitHub Pages deployment).
 - Parser tests covering the two-part finale and enrichment preservation
   (`scripts/test_parser.py`).
 

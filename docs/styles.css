@@ -509,6 +509,28 @@ mark {
 
 .site-footer a { color: var(--gold); text-decoration: underline; }
 
+/* "About This Project" button - beveled like the site's other raised buttons.
+   Scoped under .site-footer so it wins over the default gold footer-link rule. */
+.site-footer .about-link {
+  display: inline-block;
+  background: linear-gradient(#f4f9fb, #cfe0e8);
+  border: 2px outset var(--creek-light);
+  border-radius: 0;
+  color: var(--creek-dark);
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.8rem;
+  padding: 4px 11px;
+  text-decoration: none;
+}
+
+.site-footer .about-link:hover {
+  background: linear-gradient(#fff6d9, #ffe9a3);
+  color: var(--ink);
+}
+
+.site-footer .about-link:active { border-style: inset; }
+
 .attribution { margin: 0 auto 12px; max-width: 760px; }
 
 .footer-badges {
