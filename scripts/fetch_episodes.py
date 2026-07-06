@@ -128,6 +128,15 @@ def extract_display_date(cell):
     return re.sub(r"\s+", " ", text).strip()
 
 
+def combine_episode_numbers(text):
+    # Two-part episodes render their numbers in one cell, e.g. "23 24" or
+    # "127 128". Present them as a range ("23-24") using an en dash.
+    parts = text.split()
+    if len(parts) >= 2 and all(p.isdigit() for p in parts):
+        return "–".join(parts)
+    return text
+
+
 def parse_episode_row(row, columns):
     cells = row.find_all(["th", "td"])
     episode = {}
@@ -140,7 +149,7 @@ def parse_episode_row(row, columns):
 
     for field in ("no_overall", "no_in_season"):
         text = clean_text(cell_at(field))
-        episode[field] = int(text) if text.isdigit() else text
+        episode[field] = int(text) if text.isdigit() else combine_episode_numbers(text)
 
     episode["prod_code"] = clean_text(cell_at("prod_code"))
 
@@ -190,19 +199,41 @@ def parse_episode_tables(html):
             row = rows[i]
             classes = row.get("class", []) or []
             if "vevent" in classes:
+                # Two-part episodes (e.g. the series finale) span their No./
+                # Title cells with rowspan and leave empty placeholder vevent
+                # rows behind. Those carry no episode data - skip them so they
+                # don't become blank "Untitled" entries.
+                if not row.find_all(["th", "td"]):
+                    i += 1
+                    continue
+
                 episode = parse_episode_row(row, columns)
-                if i + 1 < len(rows):
-                    next_row = rows[i + 1]
-                    next_classes = next_row.get("class", []) or []
-                    if "expand-child" in next_classes:
-                        summary_div = next_row.find("div", class_="shortSummaryText") or next_row.find("td")
-                        episode["synopsis"] = clean_text(summary_div)
-                        i += 1
-                    else:
-                        episode["synopsis"] = ""
-                else:
-                    episode["synopsis"] = ""
+
+                # The summary row normally follows immediately, but for a
+                # combined two-part episode the empty placeholder vevent rows
+                # sit between the episode and its summary. Skip past them to
+                # find the real synopsis.
+                synopsis = ""
+                j = i + 1
+                while j < len(rows):
+                    nxt = rows[j]
+                    nxt_classes = nxt.get("class", []) or []
+                    if "expand-child" in nxt_classes:
+                        summary_div = nxt.find("div", class_="shortSummaryText") or nxt.find("td")
+                        synopsis = clean_text(summary_div)
+                        break
+                    # A blank placeholder vevent is part of this same episode.
+                    if "vevent" in nxt_classes and not nxt.find_all(["th", "td"]):
+                        j += 1
+                        continue
+                    # Anything else (the next real episode) means no summary.
+                    break
+
+                episode["synopsis"] = synopsis
                 episodes.append(episode)
+                # Jump past the placeholder rows and the summary we consumed.
+                i = j + 1 if synopsis else i + 1
+                continue
             i += 1
 
         if episodes:
@@ -211,9 +242,67 @@ def parse_episode_tables(html):
     return seasons
 
 
-def build_output(seasons):
+# Fields this script produces from Wikipedia. Any other key on an existing
+# episode (e.g. "news", "image") is enrichment added by fetch_news.py /
+# fetch_images.py and is carried forward across a refresh - see
+# preserve_enrichment().
+OWN_EPISODE_FIELDS = frozenset({
+    "no_overall", "no_in_season", "prod_code", "title", "directed_by",
+    "written_by", "air_date", "air_date_display", "us_viewers_millions",
+    "synopsis",
+})
+
+
+def episode_key(season_number, episode):
+    # Titles are stable across refreshes (unlike the two-part finale's episode
+    # numbers), so match on (season, title). Lower/strip guards against
+    # incidental whitespace or casing differences.
+    return season_number, (episode.get("title") or "").strip().lower()
+
+
+def load_existing(out_path):
+    """Read a prior episodes.json, if any, returning its parsed contents so we
+    can preserve enrichment. Returns None when absent or unreadable."""
+    if not out_path.exists():
+        return None
+    try:
+        return json.loads(out_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        print("  Warning: could not read existing %s (%s); "
+              "enrichment will not be preserved." % (out_path.name, exc))
+        return None
+
+
+def preserve_enrichment(seasons, previous):
+    """Carry forward enrichment fields (news, image, ...) from a previous
+    episodes.json onto freshly-parsed episodes, matched by (season, title).
+    Rebuilding from Wikipedia would otherwise drop data merged in by the
+    fetch_news.py / fetch_images.py steps. Returns the count of episodes that
+    received preserved fields."""
+    if not previous:
+        return 0
+    extras_by_key = {}
+    for season in previous.get("seasons", []):
+        s_no = season.get("season")
+        for ep in season.get("episodes", []):
+            extra = {k: v for k, v in ep.items() if k not in OWN_EPISODE_FIELDS}
+            if extra:
+                extras_by_key[episode_key(s_no, ep)] = extra
+
+    applied = 0
+    for season in seasons:
+        for ep in season["episodes"]:
+            extra = extras_by_key.get(episode_key(season["season"], ep))
+            if extra:
+                for key, value in extra.items():
+                    ep.setdefault(key, value)
+                applied += 1
+    return applied
+
+
+def build_output(seasons, sources=None):
     total_episodes = sum(len(s["episodes"]) for s in seasons)
-    return {
+    payload = {
         "source": {
             "title": SOURCE_PAGE,
             "url": SOURCE_URL,
@@ -229,6 +318,10 @@ def build_output(seasons):
         "counts": {"seasons": len(seasons), "episodes": total_episodes},
         "seasons": seasons,
     }
+    # Preserve the enrichment-source attribution block (NYT / Smithsonian).
+    if sources:
+        payload["sources"] = sources
+    return payload
 
 
 def main():
@@ -242,7 +335,17 @@ def main():
 
     print("Parsing episode tables...")
     seasons = parse_episode_tables(html)
-    payload = build_output(seasons)
+
+    # A refresh rebuilds episodes from Wikipedia; carry forward the news/image
+    # enrichment (and its attribution) from any existing file so we don't wipe
+    # what fetch_news.py / fetch_images.py added.
+    previous = load_existing(out_path)
+    preserved = preserve_enrichment(seasons, previous)
+    if previous is not None:
+        total = sum(len(s["episodes"]) for s in seasons)
+        print("Preserved enrichment for %d of %d episodes." % (preserved, total))
+
+    payload = build_output(seasons, (previous or {}).get("sources"))
 
     out_path.write_text(
         json.dumps(payload, indent=2, ensure_ascii=False),

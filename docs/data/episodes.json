@@ -5,11 +5,11 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "attribution": "Episode data adapted from Wikipedia's \"List of Dawson's Creek episodes,\" used under the Creative Commons Attribution-ShareAlike 4.0 License.",
-    "fetched_at": "2026-04-17T22:16:04+00:00"
+    "fetched_at": "2026-07-06T20:27:56+00:00"
   },
   "counts": {
     "seasons": 6,
-    "episodes": 129
+    "episodes": 127
   },
   "seasons": [
     {
@@ -36,13 +36,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Charles Augustus Lindberg",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1972.167.9_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=15477",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of the heirs of Albert Laessle: Mrs. Albertine de Bempt Laessle, Mr. Albert M. Laessle and Mr. Paul Laessle",
-            "keyword": "Pilot",
-            "keyword_source": "title"
+            "title": "Prunus maritima Marshall",
+            "image_url": "https://collections.nmnh.si.edu/media/?irn=16563849&thumb=yes",
+            "source_url": "http://n2t.net/ark:/65665/32be78077-d436-4483-ba4c-7a1971e8e1b2",
+            "unit": "NMNHBOTANY",
+            "credit": "",
+            "keyword": "coastal Massachusetts"
           }
         },
         {
@@ -66,13 +65,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Children; Verso: Children and Bacchantes (?)",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-47F31477E3122-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/58225",
-            "unit": "CHNDM",
-            "credit": "Bequest of Erskine Hewitt",
-            "keyword": "Dance",
-            "keyword_source": "title"
+            "title": "Carte-de-visite portrait of William Henry Channing",
+            "image_url": "https://ids.si.edu/ids/download?id=NMAAHC-2017_30_7_001_screen",
+            "source_url": "https://nmaahc.si.edu/object/nmaahc_2017.30.7",
+            "unit": "NMAAHC",
+            "credit": "Collection of the National Museum of African American History and Culture shared with the Library of Congress",
+            "keyword": "off-camera"
           }
         },
         {
@@ -96,13 +94,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Ko-rak-koo-kiss, a Towoccono Warrior",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1985.66.248931_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=22855",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of the Misses Henry",
-            "keyword": "Kiss",
-            "keyword_source": "title"
+            "title": "Zinowiewia pallida Lundell",
+            "image_url": "https://ids.si.edu/ids/download?id=NMNH-03356077_screen",
+            "source_url": "http://n2t.net/ark:/65665/3c1268b4a-2e93-40c5-9179-6e5b55c6fc4d",
+            "unit": "NMNHBOTANY",
+            "credit": "",
+            "keyword": "creek"
           }
         },
         {
@@ -126,13 +123,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Discovery Dance, Sac and Fox",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1985.66.448_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=4029",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr.",
-            "keyword": "Discovery",
-            "keyword_source": "title"
+            "title": "Seashore",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-54C540985C7D2-000001_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/13038",
+            "unit": "CHNDM",
+            "credit": "Gift of Henrietta Haller",
+            "keyword": "seashore"
           }
         },
         {
@@ -156,13 +152,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Door with rescue markings from Hurricane Katrina",
-            "image_url": "https://ids.si.edu/ids/download?id=NMAAHC-2014_93_001_screen",
-            "source_url": "https://nmaahc.si.edu/object/nmaahc_2014.93",
-            "unit": "NMAAHC",
-            "credit": "Collection of the Smithsonian National Museum of African American History and Culture",
-            "keyword": "Hurricane",
-            "keyword_source": "title"
+            "title": "Japanese Characters",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-8D77BD2DC1522-000001_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/97804",
+            "unit": "CHNDM",
+            "credit": "",
+            "keyword": "characters"
           }
         },
         {
@@ -186,13 +181,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Baby",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-C51D1728B1592-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/102549",
+            "title": "Sidewall",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-CHP1520_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/112523",
             "unit": "CHNDM",
-            "credit": "Given by Miss Constance W. Brand",
-            "keyword": "Baby",
-            "keyword_source": "title"
+            "credit": "Gift of Deutsches Tapetenmuseum",
+            "keyword": "relationship"
           }
         },
         {
@@ -216,13 +210,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "<I>Scene from Tulsa Race Riot June 1st 1921</I>",
-            "image_url": "https://ids.si.edu/ids/download?id=NMAAHC-2011_175_10_003_screen",
-            "source_url": "https://nmaahc.si.edu/object/nmaahc_2011.175.10",
-            "unit": "NMAAHC",
-            "credit": "Collection of the Smithsonian National Museum of African American History and Culture",
-            "keyword": "Detention",
-            "keyword_source": "title"
+            "title": "Sailboats near Newfoundland and Labrador, Canada",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-23201_02-000001_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/23201",
+            "unit": "CHNDM",
+            "credit": "Gift of Louis P. Church",
+            "keyword": "sailboat"
           }
         },
         {
@@ -246,13 +239,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Wicker rocking chair from Shearer Cottage",
-            "image_url": "https://ids.si.edu/ids/download?id=NMAAHC-2012_2_4_5001_screen",
-            "source_url": "https://nmaahc.si.edu/object/nmaahc_2012.2.4",
+            "title": "Letter announcing meeting to oppose US intervention in Angola",
+            "image_url": "https://ids.si.edu/ids/download?id=NMAAHC-2015_97_27_61_001_screen",
+            "source_url": "https://nmaahc.si.edu/object/nmaahc_2015.97.27.61",
             "unit": "NMAAHC",
-            "credit": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of Shearer Cottage",
-            "keyword": "rocking chair",
-            "keyword_source": "fallback"
+            "credit": "Collection of the Smithsonian National Museum of African American History and Culture",
+            "keyword": "intervention"
           }
         },
         {
@@ -276,13 +268,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "The Story (The Diners; Pleasures of the Table)",
-            "image_url": "https://ids.si.edu/ids/download?id=HMSG-66.2410-000001_screen",
-            "source_url": "https://hirshhorn.si.edu/collection/artwork/?edanUrl=edanmdm:hmsg_66.2410",
-            "unit": "HMSG",
-            "credit": "Hirshhorn Museum and Sculpture Garden, Smithsonian Institution, Washington, DC, Gift of Joseph H. Hirshhorn, 1966",
-            "keyword": "diner",
-            "keyword_source": "fallback"
+            "title": "Concerned Citizens Voters League Card from the home of H.C. Anderson",
+            "image_url": "https://ids.si.edu/ids/download?id=NMAAHC-1443FE591D1B2_2001_screen",
+            "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.1.62",
+            "unit": "NMAAHC",
+            "credit": "Collection of the Smithsonian National Museum of African American History and Culture",
+            "keyword": "concerning"
           }
         },
         {
@@ -306,13 +297,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Valentine",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-04A1DEF0B4082-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/52243",
+            "title": "A scene from the Passion of Christ (Christ before Pilate)",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-EF860A66FDCB2-000001_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/9380",
             "unit": "CHNDM",
-            "credit": "Gift of Eleanor and Sarah Hewitt",
-            "keyword": "Double",
-            "keyword_source": "title"
+            "credit": "Museum purchase through gift of various donors",
+            "keyword": "passionately"
           }
         },
         {
@@ -336,13 +326,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Cane inscribed THE BLUE EAGLE IS FLYING ALL OVER THE NATION, SCARING THE HUNGER AWAY, WE HAD ENOUGH OF THIS DEPRESSION, CHEER UP THE BLUE EAGLE IS IN PARTNERSHIP WITH THE N.R.A. NEW YORK CITY",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1986.65.5_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=31509",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Herbert Waide Hemphill, Jr. and museum purchase made possible by Ralph Cross Johnson",
-            "keyword": "Scare",
-            "keyword_source": "title"
+            "title": "Sidewall",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-1938-62-48MattFlynn_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/60125",
+            "unit": "CHNDM",
+            "credit": "Gift of Grace Lincoln Temple",
+            "keyword": "accompanies"
           }
         },
         {
@@ -366,13 +355,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Plate with the Contest between the Muses and the Pierides",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1929.8.479_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=29840",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of John Gellatly",
-            "keyword": "Contest",
-            "keyword_source": "title"
+            "title": "Flier for \"Skate Fever’s 1st Annual Speed Skating Contest\"",
+            "image_url": "https://ids.si.edu/ids/download?id=NMAAHC-2020_38_1_1_001_screen",
+            "source_url": "https://nmaahc.si.edu/object/nmaahc_2020.38.1.1",
+            "unit": "NMAAHC",
+            "credit": "Collection of the Smithsonian National Museum of African American History and Culture",
+            "keyword": "contestants"
           }
         },
         {
@@ -396,13 +384,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Handscreen",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-42809_01_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/42809",
-            "unit": "CHNDM",
+            "title": "Clethra acuminata Michx.",
+            "image_url": "https://ids.si.edu/ids/download?id=NMNH-03101933_screen",
+            "source_url": "http://n2t.net/ark:/65665/3bcef9c5a-cf0a-48d3-8933-46f55a019d19",
+            "unit": "NMNHBOTANY",
             "credit": "",
-            "keyword": "Decisions",
-            "keyword_source": "title"
+            "keyword": "grandfather"
           }
         }
       ]
@@ -431,13 +418,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Ko-rak-koo-kiss, a Towoccono Warrior",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1985.66.248931_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=22855",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of the Misses Henry",
-            "keyword": "Kiss",
-            "keyword_source": "title"
+            "title": "Zostera marina L. var. marina",
+            "image_url": "https://ids.si.edu/ids/download?id=NMNH-03832718_screen",
+            "source_url": "http://n2t.net/ark:/65665/3cccb277e-da2d-4d79-b209-e64a51da3437",
+            "unit": "NMNHBOTANY",
+            "credit": "",
+            "keyword": "marina"
           }
         },
         {
@@ -450,7 +436,7 @@
           "air_date": "1998-10-14",
           "air_date_display": "October 14, 1998",
           "us_viewers_millions": 7.26,
-          "synopsis": "Dawson violates Joey's privacy by reading her journal. Dawson unreasonably gets upset about what he finds, and forgets Pacey's 16th birthday. Andie gets her brother Jack a job at the Icehouse. Meanwhile, Abby and Jen start to bond. Jen tells her that she's still is in love with Dawson and wants to win him back.",
+          "synopsis": "Dawson violates Joey's privacy by reading her journal. Dawson unreasonably gets upset about what he finds, and forgets Pacey's 16th birthday. Andie gets her brother Jack a job at the Icehouse. Meanwhile, Abby and Jen start to bond. Jen tells her that she's still in love with Dawson and wants to win him back.",
           "news": {
             "headline": "When Money Is Everything, Except Hers",
             "abstract": "Watching classmates strut past in designer clothes, Wendy Williams sat silently on the yellow school bus, wearing a cheap belt and rummage-sale slacks.    One boy stopped and yanked his thumb, demanding her seat.",
@@ -460,15 +446,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Landscape (possibly of Staten Island, New York)",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1986.65.155_1-000001_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=25299",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Herbert Waide Hemphill, Jr. and museum purchase made possible by Ralph Cross Johnson",
-            "keyword": "Crossroads",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 16,
@@ -490,15 +468,7 @@
             "news_desk": "Sports Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Wall painting with alternate suggestions",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-9DAEFB18CF872-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/62797",
-            "unit": "CHNDM",
-            "credit": "Museum purchase through gift of various donors and from Eleanor G. Hewitt Fund",
-            "keyword": "Alternative",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 17,
@@ -520,15 +490,7 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Study of a Bowing Man (Christopher Columbus)",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-2937245E11F22-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/43236",
-            "unit": "CHNDM",
-            "credit": "",
-            "keyword": "Return",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 18,
@@ -551,13 +513,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Designs for Wall Panels Flanking a Doorway",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-B523750F4A162-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/61860",
-            "unit": "CHNDM",
-            "credit": "Museum purchase through gift of various donors and from Eleanor G. Hewitt Fund",
-            "keyword": "Rising",
-            "keyword_source": "title"
+            "title": "Allophylus punctatus (Poepp.) Radlk.",
+            "image_url": "https://ids.si.edu/ids/download?id=NMNH-01947227_screen",
+            "source_url": "http://n2t.net/ark:/65665/3fa64a87d-e5c9-4099-a114-17b7323f022a",
+            "unit": "NMNHBOTANY",
+            "credit": "",
+            "keyword": "undergoing"
           }
         },
         {
@@ -580,15 +541,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Children; Verso: Children and Bacchantes (?)",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-47F31477E3122-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/58225",
-            "unit": "CHNDM",
-            "credit": "Bequest of Erskine Hewitt",
-            "keyword": "Dance",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 20,
@@ -610,15 +563,7 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Housatonic Valley",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1975.93.2_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=25756",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Julian and Carl von der Lancken",
-            "keyword": "Massachusetts",
-            "keyword_source": "fallback"
-          }
+          "image": null
         },
         {
           "no_overall": 21,
@@ -641,13 +586,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Stephen Fuller Austin",
-            "image_url": "https://ids.si.edu/ids/download?id=NPG-NPG_93_380_ext_screen",
-            "source_url": "https://npg.si.edu/object/npg_NPG.93.380",
-            "unit": "NPG",
-            "credit": "National Portrait Gallery, Smithsonian Institution",
-            "keyword": "Reluctant",
-            "keyword_source": "title"
+            "title": "Cross-Stitch Sampler",
+            "image_url": "https://ids.si.edu/ids/download?id=ACM-2011_0004_0105-r001_screen",
+            "source_url": "",
+            "unit": "ACM",
+            "credit": "Gift of Ira Blount",
+            "keyword": "understand"
           }
         },
         {
@@ -671,13 +615,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Judge Thomas Ewing",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1976.31_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=6806",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Alexander Vernon Wasson",
-            "keyword": "Election",
-            "keyword_source": "title"
+            "title": "George Brinton McClellan",
+            "image_url": "https://ids.si.edu/ids/download?id=NPG-NPG_65_35_screen",
+            "source_url": "https://npg.si.edu/object/npg_NPG.65.35",
+            "unit": "NPG",
+            "credit": "National Portrait Gallery, Smithsonian Institution; transfer from the Smithsonian American Art Museum; bequest of Georgiana L. McClellan, 1953",
+            "keyword": "powerlessness"
           }
         },
         {
@@ -700,15 +643,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "John Wesley Jarvis",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1962.1.1_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=11087",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Museum purchase",
-            "keyword": "Behavior",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 24,
@@ -730,15 +665,7 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "May Flowers",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1911.6.1_2_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=5900",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of William T. Evans",
-            "keyword": "Wrote",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 25,
@@ -750,7 +677,7 @@
           "air_date": "1999-01-27",
           "air_date_display": "January 27, 1999",
           "us_viewers_millions": 6.16,
-          "synopsis": "The gang explores uncharted waters when Dawson and Pacey go on a father-son fishing trip with Mitch Leery and Pacey's critical and abusive father, Sheriff John Witter ( John Finn ), who uses the trip to tell Pacey how useless he is. But tensions really begin to rise when Pacey invites Jack along, who tries to make amends with a reluctant Dawson. Meanwhile, Jen, Joey, Andie and Abby spend a day with Gail doing a report on teenage girls in the consumer world, with Abby naturally not passing up the opportunity to insult and provoke conflicts and tension between Mrs. Leery and the girls.",
+          "synopsis": "The gang explores uncharted waters when Dawson and Pacey go on a father-son fishing trip with Mitch Leery and Pacey's critical and abusive father, Chief John Witter ( John Finn ), who uses the trip to tell Pacey how useless he is. But tensions really begin to rise when Pacey invites Jack along, who tries to make amends with a reluctant Dawson. Meanwhile, Jen, Joey, Andie and Abby spend a day with Gail doing a report on teenage girls in the consumer world, with Abby naturally not passing up the opportunity to insult and provoke conflicts and tension between Mrs. Leery and the girls.",
           "news": {
             "headline": "On Appeal, Judges Let Starr Press His Case Against a Clinton Friend",
             "abstract": "Divided Federal appeals court, in significant victory for Whitewater independent counsel Kenneth W Starr, reinstates tax fraud case against Webster L Hubbell, longtime Arkansas friend of President Clinton and his wife, Hillary Rodham Clinton; rules lower court erred in dismissing case on grounds that independent counsel exceeded mandate; provides new leverage for Starr to press Hubbell for information damaging to Clintons, while raising possible obstacle to Starr in prosecuting tax case; raises questions over whether Starr might build case on documents he collected from Hubbell under grant of immunity; says independent counsel must establish that he did not rely on Hubbell's testimony to obtain financial documents, which are major part of case; Starr charges Hubbell with accepting hundreds of thousands of dollars in bogus consulting fees from Pres Clinton's political supporters as 'hush money' on which he paid no taxes; photo (M)",
@@ -760,15 +687,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Robert Edwin Peary",
-            "image_url": "https://ids.si.edu/ids/download?id=NPG-NPG_93_353Peary-000003_screen",
-            "source_url": "https://npg.si.edu/object/npg_NPG.93.353",
-            "unit": "NPG",
-            "credit": "National Portrait Gallery, Smithsonian Institution",
-            "keyword": "Uncharted",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 26,
@@ -790,15 +709,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Fish Decoy",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1999.67.21_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=39123",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Alastair B. Martin",
-            "keyword": "Leading",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 27,
@@ -820,15 +731,7 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Pleated fan and case",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-1953-143-2oMattFlynn_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/107568",
-            "unit": "CHNDM",
-            "credit": "Gift of Mrs. Max Farrand",
-            "keyword": "Not",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 28,
@@ -851,13 +754,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "James Norris",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1999.27.39_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=38369",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Bequest of Mary Elizabeth Spencer",
-            "keyword": "Question",
-            "keyword_source": "title"
+            "title": "Dryopteris carthusiana (Villars) H.P. Fuchs",
+            "image_url": "https://ids.si.edu/ids/download?id=NMNH-01550101_screen",
+            "source_url": "http://n2t.net/ark:/65665/3c11dd988-3657-42d2-b70c-52b1e3dd5a03",
+            "unit": "NMNHBOTANY",
+            "credit": "",
+            "keyword": "less-supportive"
           }
         },
         {
@@ -880,15 +782,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Still Life with Fruit and Flowers",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1979.148_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=6394",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Museum purchase",
-            "keyword": "Careful",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 30,
@@ -910,15 +804,7 @@
             "news_desk": "Business/Financial Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Village on the Río Magdalena, Colombia",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-22380_02-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22380",
-            "unit": "CHNDM",
-            "credit": "Gift of Louis P. Church",
-            "keyword": "shore",
-            "keyword_source": "fallback"
-          }
+          "image": null
         },
         {
           "no_overall": 31,
@@ -941,13 +827,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Handscreen",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-42809_01_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/42809",
-            "unit": "CHNDM",
-            "credit": "",
-            "keyword": "Perfect",
-            "keyword_source": "title"
+            "title": "<I>Plan of Group Insurance for Employes of The Pullman Company</I>",
+            "image_url": "https://ids.si.edu/ids/download?id=NMAAHC-2014_63_63_26_001_screen",
+            "source_url": "https://nmaahc.si.edu/object/nmaahc_2014.63.63.26",
+            "unit": "NMAAHC",
+            "credit": "Collection of the Smithsonian National Museum of African American History and Culture",
+            "keyword": "accidentally"
           }
         },
         {
@@ -970,15 +855,7 @@
             "news_desk": "Sports Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Daniel Morgan",
-            "image_url": "https://ids.si.edu/ids/download?id=NPG-NPG_2001_3Morgan-000002_screen",
-            "source_url": "https://npg.si.edu/object/npg_NPG.2001.3",
-            "unit": "NPG",
-            "credit": "National Portrait Gallery, Smithsonian Institution",
-            "keyword": "Morgan",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 33,
@@ -1000,15 +877,7 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Florizel and Perdita",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1929.6.94_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=21445",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of John Gellatly",
-            "keyword": "Reunited",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 34,
@@ -1030,15 +899,7 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Sidewall",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-1953-156-8-aMattFlynn_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/107675",
-            "unit": "CHNDM",
-            "credit": "Gift of Franklin D. Roosevelt Library",
-            "keyword": "Changes",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 35,
@@ -1050,7 +911,7 @@
           "air_date": "1999-05-26",
           "air_date_display": "May 26, 1999",
           "us_viewers_millions": 6.32,
-          "synopsis": "Dawson debates whether to confide in Joey about her father's drug dealings. Sheriff Witter suspects Mr. Potter's return to illegal activities and stakes out the Icehouse. A rival of Mr. Potter sets the restaurant ablaze while the gang studies inside, heightening Dawson's distress. Gail plans to accept a job offer in Philadelphia, prompting Mitch to move back to oversee Dawson. Pacey struggles with depression after Andie's departure, leading to a confrontation with his father. Sheriff Witter realizes his shortcomings as a father through Pacey's turmoil. Concerned for Jen's well-being, Jack reconciles with her and Grams, leading to a change in living arrangements. Dawson's parents urge him to go to the police about Mr. Potter, but he confides in Joey instead. Joey assists in Mr. Potter's arrest but harbors resentment towards Dawson for his involvement, ending their relationship once again. Absent: Meredith Monroe",
+          "synopsis": "Dawson debates whether to confide in Joey about her father's drug dealings. Chief Witter suspects Mr. Potter's return to illegal activities and stakes out the Icehouse. A rival of Mr. Potter sets the restaurant ablaze while the gang studies inside, heightening Dawson's distress. Gail plans to accept a job offer in Philadelphia, prompting Mitch to move back to oversee Dawson. Pacey struggles with depression after Andie's departure, leading to a confrontation with his father. Chief Witter realizes his shortcomings as a father through Pacey's turmoil. Concerned for Jen's well-being, Jack reconciles with her and Grams, leading to a change in living arrangements. Dawson's parents urge him to go to the police about Mr. Potter, but he confides in Joey instead. Joey assists in Mr. Potter's arrest but harbors resentment towards Dawson for his involvement, ending their relationship once again. Absent: Meredith Monroe",
           "news": {
             "headline": "NATO MOVES AHEAD ON A KOSOVO FORCE OF 50,000 TROOPS",
             "abstract": "NATO approves plans for heavily armed peacekeeping force of about 50,000 soldiers for Kosovo, part of broad drive by NATO's top commander to increase political and military pressure on Yugoslav Pres Slobodan Milosevic; plan, which comes as Gen Wesley K Clark begins pushing to broaden bombing strikes, calls for troops to enter Kosovo only after Serbian troops are withdrawn; would station about 30,000 troops, including soldiers from United States, Britain, France and Germany in Macedonia, positioning allies to move swiftly into Kosovo if settlement is reached; some officials say forces could also play combat role if NATO later decides on land attack (M)",
@@ -1061,13 +922,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Fragment",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-583E3DFBBEBB2-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/147994",
+            "title": "Ornament",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-1902-1-93MattFlynn_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/12177",
             "unit": "CHNDM",
-            "credit": "Bequest of Marian Hague",
-            "keyword": "Discretion",
-            "keyword_source": "title"
+            "credit": "Gift of John Pierpont Morgan",
+            "keyword": "confrontation"
           }
         }
       ]
@@ -1095,15 +955,7 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Allegorial Painting; Head of the Virgin",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-5A63523456422-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/68324",
-            "unit": "CHNDM",
-            "credit": "Museum purchase through gift of various donors and from Eleanor G. Hewitt Fund",
-            "keyword": "Virgin",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 37,
@@ -1126,13 +978,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "<I>V19244--Colored Veterans of the 15th Regt. 369th Infantry, Marching up Fifth Avenue, New York City</I>",
-            "image_url": "https://ids.si.edu/ids/download?id=NMAAHC-2011_155_177_001_screen",
-            "source_url": "https://nmaahc.si.edu/object/nmaahc_2011.155.177",
-            "unit": "NMAAHC",
-            "credit": "Collection of the Smithsonian National Museum of African American History and Culture",
-            "keyword": "Homecoming",
-            "keyword_source": "title"
+            "title": "Bathycongrus stimpsoni Fowler",
+            "image_url": "https://ids.si.edu/ids/download?id=NMNH-Bathycongrus_stimpsoni_RAD107736_001_screen",
+            "source_url": "http://n2t.net/ark:/65665/31630bbfa-35f0-4173-abe9-bd55d395104f",
+            "unit": "NMNHFISHES",
+            "credit": "",
+            "keyword": "inadvertently"
           }
         },
         {
@@ -1156,13 +1007,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Fireplace (Chimney Piece and Mantel) Designs",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-D1234FF719282-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/32820",
+            "title": "Vase",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-276098_02_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/276098",
             "unit": "CHNDM",
-            "credit": "Purchased for the Museum by the Advisory Council",
-            "keyword": "Above",
-            "keyword_source": "title"
+            "credit": "Gift of Harry C. Sigman",
+            "keyword": "manipulates"
           }
         },
         {
@@ -1185,15 +1035,7 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Alla Nazimova",
-            "image_url": "https://ids.si.edu/ids/download?id=NPG-NPG_86_142Nazimova_d1_screen",
-            "source_url": "https://npg.si.edu/object/npg_NPG.86.142",
-            "unit": "NPG",
-            "credit": "National Portrait Gallery, Smithsonian Institution; gift of Val E. Lewton",
-            "keyword": "Movies",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 40,
@@ -1215,15 +1057,7 @@
             "news_desk": "Business/Financial Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Sidewall",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-141920_01-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/141920",
-            "unit": "CHNDM",
-            "credit": "Gift of Harvey Smith",
-            "keyword": "Indian",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 41,
@@ -1245,15 +1079,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Plate, from the \"The Secret Village of Mice\" Set",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-196624_01-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/196624",
-            "unit": "CHNDM",
-            "credit": "Museum purchase through bequest of Dona Guimaraes and from Decorative Arts Association Acquisition Fund",
-            "keyword": "Secrets",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 42,
@@ -1275,15 +1101,7 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Evening Tones",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-2002.24_3_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=71479",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of James F. Dicke II and museum purchase made possible by the American Art Forum, the Julia D. Strong Endowment and the Luisita L. and Franz H. Denghausen Endowment",
-            "keyword": "Escape",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 43,
@@ -1306,13 +1124,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Wa-kon-chásh-kaw, He Who Comes on the Thunder",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1985.66.211_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=4088",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr.",
-            "keyword": "Coming",
-            "keyword_source": "title"
+            "title": "Perodicticus ibeanus",
+            "image_url": "https://ids.si.edu/ids/download?id=NMNH-184216-184240_screen",
+            "source_url": "http://n2t.net/ark:/65665/3c044da75-ed3d-45f9-84a8-1120048ed55c",
+            "unit": "NMNHMAMMALS",
+            "credit": "",
+            "keyword": "unexpectedly"
           }
         },
         {
@@ -1336,13 +1153,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Lecointea tango (Standl.) Emygdio & A.G. Andrade",
-            "image_url": "https://ids.si.edu/ids/download?id=NMNH-00454571-000004_screen",
-            "source_url": "http://n2t.net/ark:/65665/330a00949-3a88-44a0-884b-62cb5f5cc011",
-            "unit": "NMNHBOTANY",
+            "title": "Folded letter by US Navy Surgeon David Shelton Edwards",
+            "image_url": "https://ids.si.edu/ids/download?id=NPM-1978_0652_19a_screen",
+            "source_url": "https://postalmuseum.si.edu/object/npm_1978.0652.19",
+            "unit": "NPM",
             "credit": "",
-            "keyword": "Tango",
-            "keyword_source": "title"
+            "keyword": "misunderstandings"
           }
         },
         {
@@ -1366,13 +1182,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "The Great Basin of Mount Katahdin, Maine",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-23345_02-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/23345",
-            "unit": "CHNDM",
-            "credit": "Gift of Louis P. Church",
-            "keyword": "Encounters",
-            "keyword_source": "title"
+            "title": "5c Documentary Inland Exchange revenue stamp single on marriage certificate",
+            "image_url": "https://ids.si.edu/ids/download?id=NPM-2011_2038_3_screen",
+            "source_url": "https://postalmuseum.si.edu/object/npm_2011.2038.3",
+            "unit": "NPM",
+            "credit": "",
+            "keyword": "documentary"
           }
         },
         {
@@ -1395,15 +1210,7 @@
             "news_desk": "Sports Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Employment of Negroes in Agriculture",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1964.1.183_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=20876",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Transfer from the U.S. Department of Labor",
-            "keyword": "Barefoot",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 47,
@@ -1426,13 +1233,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Third Architectural Model for \"The Gates of Hell\"",
-            "image_url": "https://ids.si.edu/ids/download?id=HMSG-74.168-000001_screen",
-            "source_url": "https://hirshhorn.si.edu/collection/artwork/?edanUrl=edanmdm:hmsg_74.168",
-            "unit": "HMSG",
-            "credit": "Hirshhorn Museum and Sculpture Garden, Smithsonian Institution, Washington, DC, Gift of Joseph H. Hirshhorn, 1974",
-            "keyword": "Weekend",
-            "keyword_source": "title"
+            "title": "Annunciator, Saturn V launch vehicle engine, SC-113",
+            "image_url": "https://ids.si.edu/ids/download?id=NASM-A19770140000_AT_06122018_CU02_screen",
+            "source_url": "http://n2t.net/ark:/65665/nv9a6796cbe-cf17-45c4-a0a2-c499c5fba806",
+            "unit": "NASM",
+            "credit": "Transferred from the National Aeronautics and Space Administration",
+            "keyword": "malfunctioning"
           }
         },
         {
@@ -1456,13 +1262,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Puppet",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-EBC38FD763492-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/53435",
-            "unit": "CHNDM",
+            "title": "Apolemia lanosa",
+            "image_url": "https://ids.si.edu/ids/download?id=NMNH-USNM_1207946_image21_Gonophore_ScaleBar_0.5mm_screen",
+            "source_url": "http://n2t.net/ark:/65665/34807ebd6-9819-4927-9aef-3bfd9e5e9222",
+            "unit": "NMNHINV",
             "credit": "",
-            "keyword": "Northern",
-            "keyword_source": "title"
+            "keyword": "re-evaluating"
           }
         },
         {
@@ -1485,15 +1290,7 @@
             "news_desk": "Business/Financial Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Valentine Mott",
-            "image_url": "https://ids.si.edu/ids/download?id=NPG-NPG_98_3_screen",
-            "source_url": "https://npg.si.edu/object/npg_NPG.98.3",
-            "unit": "NPG",
-            "credit": "National Portrait Gallery, Smithsonian Institution",
-            "keyword": "Valentine's",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 50,
@@ -1515,15 +1312,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Meditation",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1965.14.9_2_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=10044",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Emily Dorothy Ammann",
-            "keyword": "Punishment",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 51,
@@ -1545,15 +1334,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Ewer",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-1919-24-92EllenMcDermott_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/24397",
-            "unit": "CHNDM",
-            "credit": "Gift of Rodman Wanamaker",
-            "keyword": "Green",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 52,
@@ -1576,13 +1357,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Coach with Buttons and Pearls",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1986.65.291_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=24569",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Herbert Waide Hemphill, Jr. and museum purchase made possible by Ralph Cross Johnson",
-            "keyword": "Cinderella",
-            "keyword_source": "title"
+            "title": "Eight designs for altar mensae",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-2A44F96D7BE22-000001_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/61612",
+            "unit": "CHNDM",
+            "credit": "Museum purchase through gift of various donors and from Eleanor G. Hewitt Fund",
+            "keyword": "similarities"
           }
         },
         {
@@ -1605,15 +1385,7 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Wicker rocking chair from Shearer Cottage",
-            "image_url": "https://ids.si.edu/ids/download?id=NMAAHC-2012_2_4_5001_screen",
-            "source_url": "https://nmaahc.si.edu/object/nmaahc_2012.2.4",
-            "unit": "NMAAHC",
-            "credit": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of Shearer Cottage",
-            "keyword": "rocking chair",
-            "keyword_source": "fallback"
-          }
+          "image": null
         },
         {
           "no_overall": 54,
@@ -1636,13 +1408,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "The Dying Tecumseh",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1916.8.1_5_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=19670",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Transfer from the U.S. Capitol",
-            "keyword": "Stolen",
-            "keyword_source": "title"
+            "title": "Panicum sp.",
+            "image_url": "https://ids.si.edu/ids/download?id=NMNH-04304325_screen",
+            "source_url": "http://n2t.net/ark:/65665/38fe107de-265c-4aac-a89e-6f1f54426408",
+            "unit": "NMNHBOTANY",
+            "credit": "",
+            "keyword": "introductory"
           }
         },
         {
@@ -1665,15 +1436,7 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "William Wirt",
-            "image_url": "https://ids.si.edu/ids/download?id=NPG-NPG_89_11_screen",
-            "source_url": "https://npg.si.edu/object/npg_NPG.89.11",
-            "unit": "NPG",
-            "credit": "National Portrait Gallery, Smithsonian Institution",
-            "keyword": "Longest",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 56,
@@ -1696,13 +1459,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Design for a Wall Monument or Fountain",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-11706E2C70522-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/18105",
-            "unit": "CHNDM",
-            "credit": "Purchased for the Museum by the Advisory Council",
-            "keyword": "Show",
-            "keyword_source": "title"
+            "title": "Dispatch bag",
+            "image_url": "https://ids.si.edu/ids/download?id=NPM-0_186993_1c_screen",
+            "source_url": "https://postalmuseum.si.edu/object/npm_0.186993.1",
+            "unit": "NPM",
+            "credit": "",
+            "keyword": "insensitivity"
           }
         },
         {
@@ -1725,15 +1487,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Housatonic Valley",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1975.93.2_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=25756",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Julian and Carl von der Lancken",
-            "keyword": "Massachusetts",
-            "keyword_source": "fallback"
-          }
+          "image": null
         },
         {
           "no_overall": 58,
@@ -1755,15 +1509,7 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Niagara Falls",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1929.6.67_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=11098",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of John Gellatly",
-            "keyword": "True",
-            "keyword_source": "title"
-          }
+          "image": null
         }
       ]
     },
@@ -1791,13 +1537,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Wa-kon-chásh-kaw, He Who Comes on the Thunder",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1985.66.211_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=4088",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr.",
-            "keyword": "Coming",
-            "keyword_source": "title"
+            "title": "Advertisement for New Haven Railroad",
+            "image_url": "https://ids.si.edu/ids/download?id=NPM-2004_2016_13_screen",
+            "source_url": "https://postalmuseum.si.edu/object/npm_2004.2016.13",
+            "unit": "NPM",
+            "credit": "",
+            "keyword": "encouragement"
           }
         },
         {
@@ -1821,13 +1566,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "(Lobster on Black Background)",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1978.52_2_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=10030",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Mr. Henry P. McIlhenny",
-            "keyword": "Failing",
-            "keyword_source": "title"
+            "title": "July 4, 1776 John Hancock cover",
+            "image_url": "https://ids.si.edu/ids/download?id=NPM-2014_2002_1_f_screen",
+            "source_url": "https://postalmuseum.si.edu/object/npm_2014.2002.1",
+            "unit": "NPM",
+            "credit": "Gift from George Kramer",
+            "keyword": "trouble-making"
           }
         },
         {
@@ -1851,13 +1595,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Two Gentlemen",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1981.172.28_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=24926",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Mrs. Florence R. Perry",
-            "keyword": "Gentlemen",
-            "keyword_source": "title"
+            "title": "Dryopteris atrovirens C. Chr.",
+            "image_url": "https://ids.si.edu/ids/download?id=NMNH-00066488_screen",
+            "source_url": "http://n2t.net/ark:/65665/3b8a0dcc5-a7e0-4aa1-a5a6-538b33cd4782",
+            "unit": "NMNHBOTANY",
+            "credit": "",
+            "keyword": "unintentionally"
           }
         },
         {
@@ -1880,15 +1623,7 @@
             "news_desk": "Sports Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Steps",
-            "image_url": "https://ids.si.edu/ids/download?id=HMSG-78.63-000001_screen",
-            "source_url": "https://hirshhorn.si.edu/collection/artwork/?edanUrl=edanmdm:hmsg_78.63",
-            "unit": "HMSG",
-            "credit": "Hirshhorn Museum and Sculpture Garden, Smithsonian Institution, Washington, DC, Gift of Dr. and Mrs. John Gedo, 1978",
-            "keyword": "Future",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 63,
@@ -1910,15 +1645,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Túnk-aht-óh-ye, Thunderer, a Boy, and Wun-pán-to-mee, White Weasel, a Girl",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1985.66.66-67_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=4415",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr.",
-            "keyword": "Family",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 64,
@@ -1941,13 +1668,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Boston Harbor",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1970.183_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=15548",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Mrs. George Viault",
-            "keyword": "harbor",
-            "keyword_source": "fallback"
+            "title": "House of Representatives anti-lynching cover",
+            "image_url": "https://ids.si.edu/ids/download?id=NPM-2014_2004_2c_screen",
+            "source_url": "https://postalmuseum.si.edu/object/npm_2014.2004.2",
+            "unit": "NPM",
+            "credit": "",
+            "keyword": "anti-depressants"
           }
         },
         {
@@ -1971,13 +1697,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "On the Beach at Long Branch – The Children's Hour",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-45A2DD35DF022-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/96713",
-            "unit": "CHNDM",
-            "credit": "Gift of John Goldsmith Phillips, Jr.",
-            "keyword": "Goodbye",
-            "keyword_source": "title"
+            "title": "Acacia spirorbis Labill.",
+            "image_url": "https://ids.si.edu/ids/download?id=NMNH-01196304_screen",
+            "source_url": "http://n2t.net/ark:/65665/35354b1d5-fdfe-4e6e-ad97-1af76bc08761",
+            "unit": "NMNHBOTANY",
+            "credit": "",
+            "keyword": "intentionally"
           }
         },
         {
@@ -2001,13 +1726,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Evening Tones",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-2002.24_3_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=71479",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of James F. Dicke II and museum purchase made possible by the American Art Forum, the Julia D. Strong Endowment and the Luisita L. and Franz H. Denghausen Endowment",
-            "keyword": "Suspects",
-            "keyword_source": "title"
+            "title": "Indicator, Radar Interrogator, BC-929-A, AN/APN-2 Rebecca Mk IIA",
+            "image_url": "https://ids.si.edu/ids/download?id=NASM-NASM2013-01491_screen",
+            "source_url": "http://n2t.net/ark:/65665/nv9b89e4f13-c169-4022-9ac7-d7b306eadcd4",
+            "unit": "NASM",
+            "credit": "Gift of Charles L. Neumann",
+            "keyword": "interrogated"
           }
         },
         {
@@ -2030,15 +1754,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Ko-rak-koo-kiss, a Towoccono Warrior",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1985.66.248931_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=22855",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of the Misses Henry",
-            "keyword": "Kiss",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 68,
@@ -2060,15 +1776,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Patchwork cover",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-1980-31-4MattFlynn_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/163254",
-            "unit": "CHNDM",
-            "credit": "Gift of Mr. and Mrs. Stephen Smith",
-            "keyword": "Reliance",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 69,
@@ -2090,15 +1798,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Elk-Foot of the Taos Tribe",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1910.9.5_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=5829",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of William T. Evans",
-            "keyword": "Tao",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 70,
@@ -2120,15 +1820,7 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Hól-te-mál-te-téz-te-néek-ee, Sam Perryman",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1985.66.289_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=4342",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr.",
-            "keyword": "Te",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 71,
@@ -2150,15 +1842,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "King Cophetua and the Beggar Maid",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1929.6.99_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=21450",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of John Gellatly",
-            "keyword": "Hopeless",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 72,
@@ -2180,15 +1864,7 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Pleated fan",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-1931-6-118MattFlynn_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/47270",
-            "unit": "CHNDM",
-            "credit": "Bequest of Sarah Cooper Hewitt",
-            "keyword": "Winter's",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 73,
@@ -2211,13 +1887,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Pleated fan",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-1931-6-125oMattFlynn_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/47275",
-            "unit": "CHNDM",
-            "credit": "Bequest of Sarah Cooper Hewitt",
-            "keyword": "Stories",
-            "keyword_source": "title"
+            "title": "Imperata cylindrica (L.) P. Beauv.",
+            "image_url": "https://ids.si.edu/ids/download?id=NMNH-04337014_screen",
+            "source_url": "http://n2t.net/ark:/65665/3d69c9e79-b2a5-4415-a119-f70a2ce7df06",
+            "unit": "NMNHBOTANY",
+            "credit": "",
+            "keyword": "particularly"
           }
         },
         {
@@ -2241,13 +1916,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Game Football 1989 LA Raiders vs. New York Jets",
-            "image_url": "https://ids.si.edu/ids/download?id=NMAAHC-1FB8511914BF2_4007_screen",
-            "source_url": "https://nmaahc.si.edu/object/nmaahc_2014.194.3",
-            "unit": "NMAAHC",
-            "credit": "Collection of the Smithsonian National Museum of African American History and Culture",
-            "keyword": "Games",
-            "keyword_source": "title"
+            "title": "Comfort Cory Borden, Mother of Thomas Wix Borden",
+            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1999.27.72.1_1_screen",
+            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=38405",
+            "unit": "SAAM",
+            "credit": "Smithsonian American Art Museum, Bequest of Mary Elizabeth Spencer",
+            "keyword": "comfortable"
           }
         },
         {
@@ -2271,13 +1945,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Samuel Griffin",
-            "image_url": "https://ids.si.edu/ids/download?id=NPG-S_NPG_2000_4Griffin_d1_screen",
-            "source_url": "https://npg.si.edu/object/npg_S_NPG.2000.4",
-            "unit": "NPG",
-            "credit": "National Portrait Gallery, Smithsonian Institution; bequest of Alice Dulany Ball",
-            "keyword": "Admissions",
-            "keyword_source": "title"
+            "title": "Title Page of \"Le Grand Commerce ou Le Nouveau Lire Des Changes Estranges\" by Bertrand-François Barrême (1640–1703)",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-1FF4C094AF742-000001_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/25801",
+            "unit": "CHNDM",
+            "credit": "Gift of Eleanor and Sarah Hewitt",
+            "keyword": "estrangement"
           }
         },
         {
@@ -2301,13 +1974,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Design for the Corridor to the Chinese Gallery, Royal Pavilion, Brighton",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-1948-40-5MattFlynn_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/98522",
-            "unit": "CHNDM",
-            "credit": "Museum purchase through gift of Mrs. John Innes Kane",
-            "keyword": "Standard",
-            "keyword_source": "title"
+            "title": "Jepsonia heterandra Eastw.",
+            "image_url": "https://ids.si.edu/ids/download?id=NMNH-03777407_screen",
+            "source_url": "http://n2t.net/ark:/65665/3f7fd12cb-317d-4ae7-8137-f2ff1f8c625e",
+            "unit": "NMNHBOTANY",
+            "credit": "",
+            "keyword": "consummating"
           }
         },
         {
@@ -2330,15 +2002,7 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Button with Painted Lady and Dog",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-8EC3A5C733482_02_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/279621",
-            "unit": "CHNDM",
-            "credit": "",
-            "keyword": "Late",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 78,
@@ -2360,15 +2024,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Pauline Morton Sabin",
-            "image_url": "https://ids.si.edu/ids/download?id=NPG-NPG_2017_57_screen",
-            "source_url": "https://npg.si.edu/object/npg_NPG.2017.57",
-            "unit": "NPG",
-            "credit": "National Portrait Gallery, Smithsonian Institution; gift of her granddaughter, Sheila Morton Smith Cochran",
-            "keyword": "marina",
-            "keyword_source": "fallback"
-          }
+          "image": null
         },
         {
           "no_overall": 79,
@@ -2391,13 +2047,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Oó-je-en-á-he-a, Woman Who Lives in a Bear's Den",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1985.66.166_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=4476",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr.",
-            "keyword": "Separation",
-            "keyword_source": "title"
+            "title": "E. C. Worthington",
+            "image_url": "https://ids.si.edu/ids/download?id=NPG-S-NPG_96_95_14_screen",
+            "source_url": "https://npg.si.edu/object/npg_S_NPG.96.95.14",
+            "unit": "NPG",
+            "credit": "National Portrait Gallery, Smithsonian Institution; gift of Gabriel Laderman",
+            "keyword": "Worthington"
           }
         },
         {
@@ -2421,13 +2076,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Pitcher",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-242B82DC413E2_02_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/181622",
-            "unit": "CHNDM",
-            "credit": "Gift of Marcia and William Goodman",
-            "keyword": "Graduate",
-            "keyword_source": "title"
+            "title": "Designating Flag, 4th Brigade, 3rd Division, 6th Army Corps",
+            "image_url": "https://ids.si.edu/ids/download?id=NMAH-AHB2010q05751-000002_screen",
+            "source_url": "",
+            "unit": "NMAH",
+            "credit": "",
+            "keyword": "under-achiever"
           }
         },
         {
@@ -2451,13 +2105,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Nematanthus albus Chautems",
-            "image_url": "https://ids.si.edu/ids/download?id=NMNH-00662234_screen",
-            "source_url": "http://n2t.net/ark:/65665/3e71ae09a-d8fd-4d1a-b04b-1823e04663e9",
-            "unit": "NMNHBOTANY",
-            "credit": "",
-            "keyword": "Coda",
-            "keyword_source": "title"
+            "title": "Letter written to Nathan Kelsey Hall",
+            "image_url": "https://ids.si.edu/ids/download?id=NPM-1997.2001.36.p1_screen",
+            "source_url": "https://postalmuseum.si.edu/object/npm_1997.2001.36",
+            "unit": "NPM",
+            "credit": "Gift of George W. Brett in memory of Stanley Hodziewich",
+            "keyword": "anticipated"
           }
         }
       ]
@@ -2485,15 +2138,7 @@
             "news_desk": "Business/Financial Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "John Singleton Copley Self-Portrait",
-            "image_url": "https://ids.si.edu/ids/download?id=NPG-NPG_77_22-000001_screen",
-            "source_url": "https://npg.si.edu/object/npg_NPG.77.22",
-            "unit": "NPG",
-            "credit": "National Portrait Gallery, Smithsonian Institution; gift of the Morris and Gwendolyn Cafritz Foundation with matching funds from the Smithsonian Institution; frame conserved with funds from the Smithsonian Women's Committee",
-            "keyword": "Bostonians",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 83,
@@ -2515,15 +2160,7 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Third Architectural Model for \"The Gates of Hell\"",
-            "image_url": "https://ids.si.edu/ids/download?id=HMSG-74.168-000001_screen",
-            "source_url": "https://hirshhorn.si.edu/collection/artwork/?edanUrl=edanmdm:hmsg_74.168",
-            "unit": "HMSG",
-            "credit": "Hirshhorn Museum and Sculpture Garden, Smithsonian Institution, Washington, DC, Gift of Joseph H. Hirshhorn, 1974",
-            "keyword": "Weekend",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 84,
@@ -2545,15 +2182,7 @@
             "news_desk": "The Arts/Cultural Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Tramp Steamer",
-            "image_url": "https://ids.si.edu/ids/download?id=HMSG-HMSG_19662508_20240709_001_screen",
-            "source_url": "https://hirshhorn.si.edu/collection/artwork/?edanUrl=edanmdm:hmsg_66.2508",
-            "unit": "HMSG",
-            "credit": "Hirshhorn Museum and Sculpture Garden, Smithsonian Institution, Washington, DC, Gift of Joseph H. Hirshhorn, 1966",
-            "keyword": "Revisited",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 85,
@@ -2576,13 +2205,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "On the Beach at Long Branch – The Children's Hour",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-45A2DD35DF022-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/96713",
+            "title": "Sampler",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-152156_01-000001_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/152156",
             "unit": "CHNDM",
-            "credit": "Gift of John Goldsmith Phillips, Jr.",
-            "keyword": "Goodbye",
-            "keyword_source": "title"
+            "credit": "Gift of Anonymous Donor from the Fraser/Martin Collection",
+            "keyword": "soon-to-be-born"
           }
         },
         {
@@ -2595,7 +2223,7 @@
           "air_date": "2001-11-07",
           "air_date_display": "November 7, 2001",
           "us_viewers_millions": 3.77,
-          "synopsis": "Dawson takes Joey up on her invitation to spend a weekend in Boston, but the two have difficulty talking, and later Dawson has a panic attacks . Joey is asked by Professor Wilder to join a small team of students cataloguing the estate of recently-deceased author, Worthington alumni Rose Lazare. Jack is surprised when his boyfriend Tobey shows up unexpectedly, forcing Jack to choose between his fraternity's hell week and spending time with Tobey. Jack keeps leaving Tobey when his frat brothers call and Jen is left to pick up the pieces. Later, Jack tells Jen he wants to meet new people, but she says he should have been honest with Tobey, rather than avoid seeing him. The two stop speaking. Pacey is asked by Chef Danny if he (Danny) can borrow Pacey's boat for a romantic evening with his wife; Pacey agrees. Jen, on her way to a production of Othello , sees Charlie in a coffee shop touching a woman's hand; she storms in and throws iced coffee at his lap. But the woman is his sister, who had been showing off her engagement ring. Jen apologises but later sees him kissing another woman outside his dorm room.",
+          "synopsis": "Dawson takes Joey up on her invitation to spend a weekend in Boston, but the two have difficulty talking, and later Dawson has a panic attack . Joey is asked by Professor Wilder to join a small team of students cataloguing the estate of recently-deceased author, Worthington alumni Rose Lazare. Jack is surprised when his boyfriend Tobey shows up unexpectedly, forcing Jack to choose between his fraternity's hell week and spending time with Tobey. Jack keeps leaving Tobey when his frat brothers call and Jen is left to pick up the pieces. Later, Jack tells Jen he wants to meet new people, but she says he should have been honest with Tobey, rather than avoid seeing him. The two stop speaking. Pacey is asked by Chef Danny if he (Danny) can borrow Pacey's boat for a romantic evening with his wife; Pacey agrees. Jen, on her way to a production of Othello , sees Charlie in a coffee shop touching a woman's hand; she storms in and throws iced coffee at his lap. But the woman is his sister, who had been showing off her engagement ring. Jen apologises but later sees him kissing another woman outside his dorm room.",
           "news": {
             "headline": "Afghan Rebels Assert Gains, Saying U.S. Troops Helped",
             "abstract": "Northern Alliance spokesmen say they have captured three districts near approach to strategic city of Mazar-i-Sharif in northern Afghanistan with help of US military advisers; photo; map; Sec Donald Rumsfeld warns US has not confirmed claim; Qudratullah Hurmat says Americans in fight gave orders to commanders, organized troops, photographed Taliban positions and delivered ammunition by helicopter; claims capture of Taliban fighters (M)",
@@ -2606,13 +2234,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Signing of the Treaty of Versailles, 1919",
-            "image_url": "https://ids.si.edu/ids/download?id=NPG-NPG_65_83Treaty_d1_screen",
-            "source_url": "https://npg.si.edu/object/npg_NPG.65.83",
-            "unit": "NPG",
-            "credit": "National Portrait Gallery, Smithsonian Institution; transfer from the Smithsonian American Art Museum; gift of an anonymous donor, 1926",
-            "keyword": "Disillusion",
-            "keyword_source": "title"
+            "title": "Broadside for the estate sale of Robert Skeen including ten enslaved people",
+            "image_url": "https://ids.si.edu/ids/download?id=NMAAHC-2015_222_10_001_screen",
+            "source_url": "https://nmaahc.si.edu/object/nmaahc_2015.222.10",
+            "unit": "NMAAHC",
+            "credit": "Collection of the Smithsonian National Museum of African American History and Culture, Gift from the Liljenquist Family Collection",
+            "keyword": "recently-deceased"
           }
         },
         {
@@ -2636,13 +2263,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "A Gentlewoman",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1909.7.72_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=27369",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of William T. Evans",
-            "keyword": "Anxiety",
-            "keyword_source": "title"
+            "title": "Pachyptila vittata",
+            "image_url": "https://ids.si.edu/ids/download?id=NMNH-vol.107_536551-536575_screen",
+            "source_url": "http://n2t.net/ark:/65665/346c9154e-1a3f-42e7-b13a-8bc7d095310a",
+            "unit": "NMNHBIRDS",
+            "credit": "",
+            "keyword": "possessions"
           }
         },
         {
@@ -2665,15 +2291,7 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Storm King on the Hudson",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1929.6.20_4_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=5183",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of John Gellatly",
-            "keyword": "sailboat",
-            "keyword_source": "fallback"
-          }
+          "image": null
         },
         {
           "no_overall": 89,
@@ -2696,13 +2314,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "New Hampshire Lake--Raymond",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1985.88_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=10124",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Joseph and Hazel R. Hawthorne",
-            "keyword": "Hampshire",
-            "keyword_source": "title"
+            "title": "Frances Folsom Cleveland",
+            "image_url": "https://ids.si.edu/ids/download?id=NPG-S_NPG_77_124_ext_screen",
+            "source_url": "https://npg.si.edu/object/npg_S_NPG.77.124",
+            "unit": "NPG",
+            "credit": "National Portrait Gallery, Smithsonian Institution; gift of Frances Payne",
+            "keyword": "non-romantic"
           }
         },
         {
@@ -2725,15 +2342,7 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Pleated fan",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-1931-6-125oMattFlynn_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/47275",
-            "unit": "CHNDM",
-            "credit": "Bequest of Sarah Cooper Hewitt",
-            "keyword": "Stories",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 91,
@@ -2755,15 +2364,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Portraits of a Grizzly Bear and Mouse, Life Size",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1985.66.603_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=4322",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr.",
-            "keyword": "Destruction",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 92,
@@ -2785,15 +2386,7 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Bassin de Neptune, Versailles",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1974.69.18_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=1707",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Transfer from Cooper-Hewitt Museum of Decorative Arts and Design, Smithsonian Institution",
-            "keyword": "Something",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 93,
@@ -2815,15 +2408,7 @@
             "news_desk": "Business/Financial Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Sewing cabinet",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-5B90F9F95AA22-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/41924",
-            "unit": "CHNDM",
-            "credit": "Bequest of Mrs. John Innes Kane",
-            "keyword": "Arrangements",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 94,
@@ -2845,15 +2430,7 @@
             "news_desk": "Business/Financial Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Bassin de Neptune, Versailles",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1974.69.18_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=1707",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Transfer from Cooper-Hewitt Museum of Decorative Arts and Design, Smithsonian Institution",
-            "keyword": "Something",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 95,
@@ -2876,13 +2453,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Walt Disney",
-            "image_url": "https://ids.si.edu/ids/download?id=NPG-NPG_86_193_ext_screen",
-            "source_url": "https://npg.si.edu/object/npg_NPG.86.193",
-            "unit": "NPG",
-            "credit": "National Portrait Gallery, Smithsonian Institution",
-            "keyword": "Filmmaking",
-            "keyword_source": "title"
+            "title": "Patent Model of a Hand Stamp",
+            "image_url": "https://ids.si.edu/ids/download?id=NMAH-MAH-69697_screen",
+            "source_url": "",
+            "unit": "NMAH",
+            "credit": "",
+            "keyword": "self-acceptance"
           }
         },
         {
@@ -2905,15 +2481,7 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Robert Hooper",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-2006.12.1_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=74789",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Diane and Norman Bernstein",
-            "keyword": "Downtown",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 97,
@@ -2935,15 +2503,7 @@
             "news_desk": "Business/Financial Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "View of the Picture Gallery at the Château d'Eu (Vue de la Galerie au Château d'Eu)",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-CHP6009_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/229931",
-            "unit": "CHNDM",
-            "credit": "Thaw Collection",
-            "keyword": "Lonely",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 98,
@@ -2955,7 +2515,7 @@
           "air_date": "2002-04-03",
           "air_date_display": "April 3, 2002",
           "us_viewers_millions": 4.52,
-          "synopsis": "Charlie learns that the lead singer of his band has quit; he begs Joey to take over, as the band have a paying gig on the morrow. Pacey agrees to drive her and Audrey the six hours. Charlie, who overslept and missed his ride with the rest of the band, turns up needing a ride. Pacey dislikes Charlie as the latter has wronged Jen. The drive is fraught with arguments and sniping from Charlie. Meanwhile, Dawson, Jen, Jack and Grams return to Capeside for Lily's first birthday party, and Dawson is uncomfortable with his mother's friendship with Nathan (Scott Stevens), who also has a young child. Jen confesses to Jack that she wants to break up with Dawson, missing the freedom of getting to make her own choices and be spontaneous. Dawson and Jen argue. Having talked to his mother, Dawson accepts that she is interested in a man again after her husband died. Joey wows the crowd, though she requires some duet assistance from Charlie to do so. Audrey and pacey's relationship is back on and Pacey doesn't want to drive home yet. The four of them take two rooms in a motel. Joey hands out by the pool and Charlie says he's going to bed and gives her a key to the room. Joey later goes to the room and lies down on the bed, fully clothed, with Charlie.",
+          "synopsis": "Charlie learns that the lead singer of his band has quit; he begs Joey to take over, as the band have a paying gig the next day. Pacey agrees to drive her and Audrey the six hours. Charlie, who overslept and missed his ride with the rest of the band, turns up needing a ride. Pacey dislikes Charlie as the latter has wronged Jen. The drive is fraught with arguments and sniping from Charlie. Meanwhile, Dawson, Jen, Jack and Grams return to Capeside for Lily's first birthday party, and Dawson is uncomfortable with his mother's friendship with Nathan (Scott Stevens), who also has a young child. Jen confesses to Jack that she wants to break up with Dawson, missing the freedom of getting to make her own choices and be spontaneous. Dawson and Jen argue. Having talked to his mother, Dawson accepts that she is interested in a man again after her husband died. Joey wows the crowd, though she requires some duet assistance from Charlie to do so. Audrey and pacey's relationship is back on and Pacey doesn't want to drive home yet. The four of them take two rooms in a motel. Joey hands out by the pool and Charlie says he's going to bed and gives her a key to the room. Joey later goes to the room and lies down on the bed, fully clothed, with Charlie.",
           "news": {
             "headline": "City's Pension Funds Reel After Taking a Dual Blow",
             "abstract": "One of most damaging but least scrutinized causes of New York City's current fiscal crisis is city's pension system, which has to pay out more generous benefits to retirees at time when investments have lost more than $9 billion in stock market; city estimated two years ago that it would need to contribute $817 million to funds in fiscal 2003, but figure is now more than $2 billion, and forms major portion of $4.76-billion deficit; predicament is worsened by earlier decision to shift much of pension funds into aggressive stock investments; chief actuary Robert North discusses 'classic' funding problem of benefits going up and income declining, requiring higher city contributions; graphs; key factor driving up costs is cost-of-living adjustment for both city and state retirees, which state enacted two years ago over Giuliani administration's objections: that alone costs more than twice what city spends each year on parks; city's funds have also done worse than average in last two years; Comptroller William C Thompson Jr defends decision to keep 70 percent of funds in stocks and 30 percent in fixed-income investments (L)",
@@ -2965,15 +2525,7 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Between Lausanne and Vevey, Above the Highway",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1988.95_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=23445",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Madame Jeanne T. Strong",
-            "keyword": "Highway",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 99,
@@ -2995,15 +2547,7 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Man with Cigarette",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1952.13.45_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=1258",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Laura Dreyfus Barney and Natalie Clifford Barney in memory of their mother, Alice Pike Barney",
-            "keyword": "Cigarette",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 100,
@@ -3025,15 +2569,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Sidewall",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-1903-11-15MattFlynn_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/12484",
-            "unit": "CHNDM",
-            "credit": "Gift of Sarah Cooper Hewitt",
-            "keyword": "Light",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 101,
@@ -3055,15 +2591,7 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Oó-je-en-á-he-a, Woman Who Lives in a Bear's Den",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1985.66.166_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=4476",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr.",
-            "keyword": "Separate",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 102,
@@ -3085,15 +2613,7 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Sketchbook Page, Folio 95: Three Paintings after Giulio Romano; Verso: Lion and Eagle",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-0D865AA3934E2-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/7835",
-            "unit": "CHNDM",
-            "credit": "Museum purchase through gift of various donors",
-            "keyword": "After",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 103,
@@ -3115,15 +2635,7 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "The Birches of the Catskills",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1967.144_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=27658",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of William Katzenbach",
-            "keyword": "New England",
-            "keyword_source": "fallback"
-          }
+          "image": null
         },
         {
           "no_overall": 104,
@@ -3145,15 +2657,7 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Beaker with Water Birds (One of a Pair)",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-B056EC3EEE692-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/194941",
-            "unit": "CHNDM",
-            "credit": "Gift of Wendy Vanderbilt Lehman",
-            "keyword": "Swan",
-            "keyword_source": "title"
-          }
+          "image": null
         }
       ]
     },
@@ -3180,15 +2684,7 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Letter of marriage consent to Florian Cox from John A. Cox",
-            "image_url": "https://ids.si.edu/ids/download?id=NMAAHC-2012_46_9_2_001_screen",
-            "source_url": "https://nmaahc.si.edu/object/nmaahc_2012.46.9.2",
-            "unit": "NMAAHC",
-            "credit": "Collection of the Smithsonian National Museum of African American History and Culture",
-            "keyword": "Alright",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 106,
@@ -3210,15 +2706,7 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Urn",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-8B1A5DBD658A2-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/17912",
-            "unit": "CHNDM",
-            "credit": "From the Collection of Léon Decloux.??? Given y the Council for the Museum",
-            "keyword": "Remains",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 107,
@@ -3240,15 +2728,7 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Anson Greene Phelps",
-            "image_url": "https://ids.si.edu/ids/download?id=NPG-NPG_71_42_screen",
-            "source_url": "https://npg.si.edu/object/npg_NPG.71.42",
-            "unit": "NPG",
-            "credit": "National Portrait Gallery, Smithsonian Institution; gift of the Phelps Dodge Foundation",
-            "keyword": "Importance",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 108,
@@ -3270,15 +2750,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Buffalo Chase, a Single Death",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1985.66.408_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=3952",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr.",
-            "keyword": "Instant",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 109,
@@ -3301,13 +2773,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Ten-sqúat-a-way, The Open Door, Known as The Prophet, Brother of Tecumseh",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1985.66.279_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=4301",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Mrs. Joseph Harrison, Jr.",
-            "keyword": "Imposters",
-            "keyword_source": "title"
+            "title": "Ford Model A half-ton parcel post truck",
+            "image_url": "https://ids.si.edu/ids/download?id=NPM-1990_0587_2_screen",
+            "source_url": "https://postalmuseum.si.edu/object/npm_1990.0587.2",
+            "unit": "NPM",
+            "credit": "Gift of Wayne F. and Lois A. Schweitzer",
+            "keyword": "prioritizing"
           }
         },
         {
@@ -3330,15 +2801,7 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Haystacks",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1983.95.214_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=23658",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Irwin M. Sparr",
-            "keyword": "Living",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 111,
@@ -3361,13 +2824,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Farm Interior: Breton Children Feeding Rabbits",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1983.66_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=14809",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Museum purchase",
-            "keyword": "Tripping",
-            "keyword_source": "title"
+            "title": "Too Late! Too Late!",
+            "image_url": "https://ids.si.edu/ids/download?id=NMAH-2003-20113-000001_screen",
+            "source_url": "",
+            "unit": "NMAH",
+            "credit": "Harry T. Peters \"America on Stone\" Lithography Collection",
+            "keyword": "too-little-too-late"
           }
         },
         {
@@ -3390,15 +2852,7 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Untitled (Spiderweb and Daisies)",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1983.83.25_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=3391",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Bequest of Carolann Smurthwaite in memory of her mother, Caroline Atherton Connell Smurthwaite",
-            "keyword": "Spiderwebs",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 113,
@@ -3410,7 +2864,7 @@
           "air_date": "2002-11-20",
           "air_date_display": "November 20, 2002",
           "us_viewers_millions": 4.33,
-          "synopsis": "Famed movie star Max Winter ( Eddie Cahill ) arrives on the set of Wicked Dead to shoot his scenes and Natasha eagerly sequesters herself to rehearse with him. But she lies to Max that she has no current romantic involvements -- which both Dawson and Todd overhear. Dawson plans to confront her about it -- especially after seeing Max leave her hotel room -- but ends up staying quiet. Meanwhile, Joey is trying to cram for Hetson's final at Hell's Kitchen (the library is packed and she can't face Audrey). Eddie offers her the use of his studio apartment. She falls asleep, and later Eddie beds down on the floor. He wakes her up at dawn. Joey says usually she goes slow and is trying to find a reason not to consummate the relationship but she can't find one, so the two enjoy a morning of sex and fall asleep ...only to wake at 11:00am! Joey is two hours late for her final. She appeals to Hetson for a second chance, but he says he must treat everyone the same and work she completed is worth a D. Heston visits Hell's Kitchen that evening for a meal, and openly taunts both her and Eddie, leading to the latter punching Heston. Eddie is fired but Joey thanks him saying that Heston deserved it. Meantime, Pacey invites Emma to an office holiday party and buys her a $300 little black dress . She modifies it to suit her punk fashion sense and still looks hot. Later, Emma learns that the party involves a contest: the employee who brought the hottest date will win $1,000. Emma leaves, angry and disappointed. At the flat, Pacey apologizes for deceiving her but says he still believed her to be the most attractive woman there. The two kiss but are interrupted by Jack (Kerr Smith's only on-screen appearance in the episode), who plops on the sofa and turns on the TV. Absent: Michelle Williams, Busy Philipps",
+          "synopsis": "Famed movie star Max Winter ( Eddie Cahill ) arrives on the set of Wicked Dead to shoot his scenes and Natasha eagerly sequesters herself to rehearse with him. But she lies to Max that she has no current romantic involvements -- which both Dawson and Todd overhear. Dawson plans to confront her about it -- especially after seeing Max leave her hotel room -- but ends up staying quiet. Meanwhile, Joey is trying to cram for Hetson's final at Hell's Kitchen (the library is packed and she can't face Audrey). Eddie offers her the use of his studio apartment. She falls asleep, and later Eddie beds down on the floor. He wakes her up at dawn. Joey says usually she goes slow and is trying to find a reason not to consummate the relationship but she can't find one, so the two enjoy a morning of sex and fall asleep ...only to wake at 11:00am! Joey is two hours late for her final. She appeals to Hetson for a second chance, but he says he must treat everyone the same and work she completed is worth a D. Hetson visits Hell's Kitchen that evening for a meal, and openly taunts both her and Eddie, leading to the latter punching Hetson. Eddie is fired but Joey thanks him saying that Hetson deserved it. Meantime, Pacey invites Emma to an office holiday party and buys her a $300 little black dress . She modifies it to suit her punk fashion sense and still looks hot. Later, Emma learns that the party involves a contest: the employee who brought the hottest date will win $1,000. Emma leaves, angry and disappointed. At the flat, Pacey apologizes for deceiving her but says he still believed her to be the most attractive woman there. The two kiss but are interrupted by Jack (Kerr Smith's only on-screen appearance in the episode), who plops on the sofa and turns on the TV. Absent: Michelle Williams, Busy Philipps",
           "news": {
             "headline": "TV Memo; Forget the Sex and Violence; Shame Is the Ratings Leader",
             "abstract": "Article on humiliation, more than sex or violence, as unifying principle behind successul reality shows like The Bachelor or Survivor; reports there is more ahead, from ABC's The Will, in which contestants compete for inheritance, to Exhaustion, Fox game show based on sleep deprivation; HBO hopes to top rivals with Cathouse, featuring hidden cameras in Nevada brothel; viewers have shown insatiable appetite for queasy thrill that comes from watching ordinary people suffer searing public humiliation in exchange for 15 minutes of dubious fame, or shame; The Bachelor finale, when Aaron chooses between golden-haired Brooke and 'brainy' brunette Helene, is expected to have highest ratings of year; photo; distaff version, The Bachelorette, is planned next year, though without same kick; shows with more benign pranks, such as Candid Camera revival or TNN's Oblivious, have dismal ratings, suggesting that viewers perfer humiliation served raw (M)",
@@ -3421,13 +2875,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Elizabeth Winthrop Chanler (Mrs. John Jay Chapman)",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1980.71_3_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=21621",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Chanler A. Chapman",
-            "keyword": "Everything",
-            "keyword_source": "title"
+            "title": "Sidewall",
+            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-1998-75-92_screen",
+            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/213677",
+            "unit": "CHNDM",
+            "credit": "Gift of The Museum at The Fashion Institute of Technology",
+            "keyword": "involvements"
           }
         },
         {
@@ -3450,15 +2903,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Cape Cod, Sand Dune",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1965.14.1_2_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=10042",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Emily Dorothy Ammann",
-            "keyword": "Cape Cod",
-            "keyword_source": "fallback"
-          }
+          "image": null
         },
         {
           "no_overall": 115,
@@ -3480,15 +2925,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Carte-de-visite of a Freedmen's School with students and teachers",
-            "image_url": "https://ids.si.edu/ids/download?id=NMAAHC-2020_10_9_2_001_screen",
-            "source_url": "https://nmaahc.si.edu/object/nmaahc_2020.10.9.2",
-            "unit": "NMAAHC",
-            "credit": "Collection of the Smithsonian National Museum of African American History and Culture",
-            "keyword": "Days",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 116,
@@ -3510,15 +2947,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Title of the Seventh Set of \"Suite des Fragmens\"",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-392C382F2E462-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/28437",
-            "unit": "CHNDM",
-            "credit": "Purchased for the Museum by the Advisory Council",
-            "keyword": "Right",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 117,
@@ -3541,13 +2970,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Colonoware pot from Cooper River, Charleston County, SC",
-            "image_url": "https://ids.si.edu/ids/download?id=NMAAHC-2017_108_1_2_001_screen",
-            "source_url": "https://nmaahc.si.edu/object/nmaahc_2017.108.1.2",
+            "title": "Letter of invitation from the Committee to Free the SASO 9",
+            "image_url": "https://ids.si.edu/ids/download?id=NMAAHC-2015_97_27_11_001_screen",
+            "source_url": "https://nmaahc.si.edu/object/nmaahc_2015.97.27.11",
             "unit": "NMAAHC",
             "credit": "Collection of the Smithsonian National Museum of African American History and Culture",
-            "keyword": "Bottom",
-            "keyword_source": "title"
+            "keyword": "take-no-prisoners"
           }
         },
         {
@@ -3570,15 +2998,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Seconnet Point, Rhode Island",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1967.142.1_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=27661",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, L.E. Katzenbach Fund",
-            "keyword": "Clean",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 119,
@@ -3600,15 +3020,7 @@
             "news_desk": "National Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Chimarrhis cymosa Jacq.",
-            "image_url": "https://ids.si.edu/ids/download?id=NMNH-00793973_screen",
-            "source_url": "http://n2t.net/ark:/65665/367d130ba-1bbd-43f5-954b-298c0f9c64a8",
-            "unit": "NMNHBOTANY",
-            "credit": "",
-            "keyword": "Castaways",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 120,
@@ -3620,7 +3032,7 @@
           "air_date": "2003-03-26",
           "air_date_display": "March 26, 2003",
           "us_viewers_millions": 3.05,
-          "synopsis": "Professor Heston asks Joey to baby-sit for Harley to make sure she does her homework; but Joey ends up serving as relationship counselor when she finds Harley's boyfriend, Patrick ( Taylor Handley ), hiding in the house. Patrick starts to drool over Joey which makes Harley jealous. Meanwhile, Dawson pays a visit to his past when he's asked to speak to Mr. Gold's class at Capeside High about how it is to be working in L.A. One of the students, George (Lukas Behnken), asks Dawson to watch his film, leading Dawson to realize that he's moved on from the teenager he once was. Pacey also returns to Capeside when his father is admitted to the hospital after suffering a heart attack. Pacey has an argument with his brother, Doug, about the way Pacey's been treating the family by shutting them out. He ends up at Dawson's house to check on the repairs after Audrey's incident over Christmas, and Dawson invites him in to renew their friendship. Absent: Michelle Williams, Kerr Smith, Busy Philipps",
+          "synopsis": "Professor Hetson asks Joey to baby-sit for Harley to make sure she does her homework; but Joey ends up serving as relationship counselor when she finds Harley's boyfriend, Patrick ( Taylor Handley ), hiding in the house. Patrick starts to drool over Joey which makes Harley jealous. Meanwhile, Dawson pays a visit to his past when he's asked to speak to Mr. Gold's class at Capeside High about how it is to be working in L.A. One of the students, George (Lukas Behnken), asks Dawson to watch his film, leading Dawson to realize that he's moved on from the teenager he once was. Pacey also returns to Capeside when his father is admitted to the hospital after suffering a heart attack. Pacey has an argument with his brother, Doug, about the way Pacey's been treating the family by shutting them out. He ends up at Dawson's house to check on the repairs after Audrey's incident over Christmas, and Dawson invites him in to renew their friendship. Absent: Michelle Williams, Kerr Smith, Busy Philipps",
           "news": {
             "headline": "Even Some of Hussein's Arab Foes Take a Certain Pride in His Fight",
             "abstract": "Arabs across Middle East, even those hating Saddam Hussein's regime, are taking pride in Iraq's resistance to US power, wanting him to be ousted but hoping he holds on for while to teach Americans a lesson; sentiment responds both to US expectation of quick victory and to years of repeated setbacks against Israel and perceived humiliations; educated elites, seeking deliverance from repressive governments, hope US wants to create model for region, but US lacks credible track record; suspicion of modern crusade against Islam also tends to overwhelm other considerations; regimes like Syria's also fear they are next (M)",
@@ -3630,15 +3042,7 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Textile",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-CH6090_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/210827",
-            "unit": "CHNDM",
-            "credit": "Museum purchase from Smithsonian Institution Collections Acquisition Program, General Acquisitions Endowment, General Acquisition and Textile Funds, Sarah Cooper-Hewitt, Pauline Cooper-Noyes, and Au Panier Fleuri Funds and through gifts of Mrs. John Innes Kane, L'Antiquaire, Inc., Anonymous Donor, Mrs. Cecil Sherman Baker, McMillen, Inc., Miss Elinor Merrell, J.P. Morgan, and through bequest of Mrs. Josephine Howell",
-            "keyword": "Then",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 121,
@@ -3660,15 +3064,7 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Texan Bull Pulled Down by Jaguars",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1895.10.6_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=13559",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of the artist",
-            "keyword": "Violence",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 122,
@@ -3690,15 +3086,7 @@
             "news_desk": "Business/Financial Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Zeuxis painting Helen",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-9320_03-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/9320",
-            "unit": "CHNDM",
-            "credit": "Museum purchase through gift of various donors",
-            "keyword": "Bites",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 123,
@@ -3721,13 +3109,12 @@
             "print_section": "A"
           },
           "image": {
-            "title": "Rocky Seashore",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1989.43.3_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=7975",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Mr. and Mrs. James N. Rosenberg",
-            "keyword": "seashore",
-            "keyword_source": "fallback"
+            "title": "Psychological Test, Rorschach Test",
+            "image_url": "https://ids.si.edu/ids/download?id=NMAH-AHB2017q016332_screen",
+            "source_url": "",
+            "unit": "NMAH",
+            "credit": "Gift of David Shakow",
+            "keyword": "self-destructive"
           }
         },
         {
@@ -3740,7 +3127,7 @@
           "air_date": "2003-04-23",
           "air_date_display": "April 23, 2003",
           "us_viewers_millions": 3.47,
-          "synopsis": "Pacey learns he has lost all of his as well as Dawson's money in the stock market after unwisely investing all of it in the Stepatech bio-tech stock that just went bust after a public FDA rejection of Stepatech's \"miracle flu\" drug. Sadia Shaw then breaks up with Pacey after telling him that she and her former boyfriend have decided to get back together. After work, things turn from bad to worse for Pacey when he privately asks his boss Rich Rinaldi to borrow $18,000 to refund Dawson's money, but Rinaldi refuses. Frustrated and angry after Rinaldi insults Pacey one too many times by calling him a loser, Pacey physically attacks Rinaldi and is immediately fired. Meanwhile, Joey passes her English final with an 'A−', which earns her a C+ average grade for the class, and is relieved that her long ordeal with the insufferable Professor Hetson is over. However, Joey later tells Heston that she wants him as her adviser when she decides to choose English as her major. Elsewhere, Eddie surprises Joey with a trip to Europe for the summer, but a fiery conversation about how differently they live their lives leaves both of them questioning their future together. Eddie ends up breaking up with Joey with a letter. Also, David finally breaks up with Jack, who ponders if he was only with David to prove to himself that he could hold a steady relationship.",
+          "synopsis": "Pacey learns he has lost all of his as well as Dawson's money in the stock market after unwisely investing all of it in the Stepatech bio-tech stock that just went bust after a public FDA rejection of Stepatech's \"miracle flu\" drug. Sadia Shaw then breaks up with Pacey after telling him that she and her former boyfriend have decided to get back together. After work, things turn from bad to worse for Pacey when he privately asks his boss Rich Rinaldi to borrow $18,000 to refund Dawson's money, but Rinaldi refuses. Frustrated and angry after Rinaldi insults Pacey one too many times by calling him a loser, Pacey physically attacks Rinaldi and is immediately fired. Meanwhile, Joey passes her English final with an 'A−', which earns her a C+ average grade for the class, and is relieved that her long ordeal with the insufferable Professor Hetson is over. However, Joey later tells Hetson that she wants him as her adviser when she decides to choose English as her major. Elsewhere, Eddie surprises Joey with a trip to Europe for the summer, but a fiery conversation about how differently they live their lives leaves both of them questioning their future together. Eddie ends up breaking up with Joey with a letter. Also, David finally breaks up with Jack, who ponders if he was only with David to prove to himself that he could hold a steady relationship.",
           "news": {
             "headline": "PRESIDENT WILLING TO GIVE GREENSPAN NEW TERM AT FED",
             "abstract": "Pres Bush says Alan Greenspan deserves fifth term as Federal Reserve chairman, in effect leaving to Greenspan decision of whether to extend his long tenure, interview with financial journalists; White House officials say Bush will renominate Greenspan before his current four-year term expires in June 2004; Greenspan, 77, has been chairman since 1987; he undergoes prostate surgery; photo (M)",
@@ -3750,15 +3137,7 @@
             "news_desk": "Business/Financial Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Design for a Painted Porcelain Plate, Le Poisson (Pisces) from Le Zodiaque Travesti (The Farcical Zodiac) Service",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-F18D295B7D612-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/191021",
-            "unit": "CHNDM",
-            "credit": "Museum purchase through gift of James Amster",
-            "keyword": "Catch",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 125,
@@ -3780,15 +3159,7 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "On the Beach at Long Branch – The Children's Hour",
-            "image_url": "https://ids.si.edu/ids/download?id=CHSDM-45A2DD35DF022-000001_screen",
-            "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/96713",
-            "unit": "CHNDM",
-            "credit": "Gift of John Goldsmith Phillips, Jr.",
-            "keyword": "Goodbye",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
           "no_overall": 126,
@@ -3810,19 +3181,11 @@
             "news_desk": "Foreign Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "The Pilgrim of the Cross at the End of His Journey (study for series, The Cross and the World)",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1965.10_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=5078",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Museum purchase",
-            "keyword": "Redemption",
-            "keyword_source": "title"
-          }
+          "image": null
         },
         {
-          "no_overall": "127 128",
-          "no_in_season": "23 24",
+          "no_overall": "127–128",
+          "no_in_season": "23–24",
           "prod_code": "623 624",
           "title": "All Good Things... ...Must Come to An End",
           "directed_by": "James Whitmore Jr.",
@@ -3830,7 +3193,7 @@
           "air_date": "2003-05-14",
           "air_date_display": "May 14, 2003",
           "us_viewers_millions": 7.3,
-          "synopsis": "",
+          "synopsis": "Five years have passed, and everyone, now aged 25, is reunited in Capeside for a special wedding. Dawson has been living in Los Angeles producing his autobiographical television series The Creek . Joey is now a book editor living in New York City with her boyfriend, Christopher ( Jeremy Sisto ). Pacey has reopened the Icehouse Restaurant. Jen is a single mom living with Grams in New York and managing an art gallery in SoHo. And Jack is an English teacher at Capeside High, and is in a relationship with Doug, now sheriff of Capeside, though the latter is unwilling to publicly come out of the closet. Absent is Audrey who is singing backup for John Mayer , touring Europe, and has a boyfriend she dubs the 'anti-Pacey'. The five friends catch up over dinner; later, Joey ends up at Dawson’s house, like always. They catch up, and Joey spends the night because Dawson insists, while also leaving before he wakes up. During Gail's wedding, Jen collapses while dancing with Dawson and is sent to the hospital, where it is revealed that she is dying of heart failure . They all get turns to say goodbye to Jen, as it is her wish they are not sad and instead joke about the matter at hand. Later, Dawson helps Jen make a video for her infant daughter, asking her to never stop loving and dreaming and to believe in God because it is good to have something to believe in. Joey comforts him as he struggles to come to terms with Jen's fading health. As her dying wish, she begs Joey to stop running and put everyone out of their misery by making a choice between Dawson and Pacey, since they both are evidently still in love with her. Jack, whom Jen named godparent to her daughter Amy, insists on adopting Amy. Jen later passes away with Grams by her side. Jen’s death forces everyone to grow up and stop running. Doug tells Jack he's willing to spend his life with him and wants to help raise Amy. Pacey tells Joey that, despite his endless love for her, he feels like he is holding her back, as she has fulfilled her dreams of leaving Capeside, where he feels like he is destined to be stuck there. She tells him that she loves both him and Dawson in different ways and calls Dawson her soulmate. Before she can clarify, they are interrupted by Gail and then Bessie. Joey checks in on Dawson, who is lost in memories of Jen's first day on the Creek. They reconfirm the survival and significance of their love and vaguely defined relationship... then declare each other their soulmates. Joey tearfully tells Dawson she loves him, which he reciprocates. “You and me... always.” “Always.” EPILOGUE. Sometime later, it is revealed that Pacey and Joey are living together in New York, finally back together. They delightedly call Dawson after watching the season finale of his show. The three converse happily, apparently having reconciled their dynamic. Dawson tells them that he is going to be meeting his idol, Steven Spielberg , tomorrow, much to Pacey and Joey's delight. The three converse as the camera pans to a photograph of the three with Jen, and the show fades to footage of the \"Core Four\" on the beach all those years ago. In 2011, the whole two-part finale was ranked #16 on the TV Guide Network special, TV's Most Unforgettable Finales. Absent: Busy Philipps",
           "news": {
             "headline": "He's 20, and at 93, She's His Oldest Friend",
             "abstract": "Article on unlikely warm friendship between 93-year-old Margaret Oliver and Elvis Checo, 20-year-old Dominican-born youth who visits her regularly at Jewish Home and Hospital in Manhattan; photos; Checo, parentless and living on his own, signed up as volunteer and was hired by Oliver's family, although he spends many more hours with her as companion, exchanging conversation and wisdom across the generations (M)",
@@ -3840,46 +3203,7 @@
             "news_desk": "Metropolitan Desk",
             "print_section": "A"
           },
-          "image": {
-            "title": "Gateway, Tangier",
-            "image_url": "https://ids.si.edu/ids/download?id=SAAM-1983.95.190_1_screen",
-            "source_url": "https://americanart.si.edu/collections/search/artwork/?id=23655",
-            "unit": "SAAM",
-            "credit": "Smithsonian American Art Museum, Gift of Mr. and Mrs. Norman Robbins",
-            "keyword": "Things",
-            "keyword_source": "title"
-          }
-        },
-        {
-          "no_overall": "",
-          "no_in_season": "",
-          "prod_code": "",
-          "title": "",
-          "directed_by": "",
-          "written_by": "",
-          "air_date": "",
-          "air_date_display": "",
-          "synopsis": "",
           "image": null
-        },
-        {
-          "no_overall": "",
-          "no_in_season": "",
-          "prod_code": "",
-          "title": "",
-          "directed_by": "",
-          "written_by": "",
-          "air_date": "",
-          "air_date_display": "",
-          "synopsis": "Five years have passed, and everyone, now aged 25, is reunited in Capeside for a special wedding. Dawson has been living in Los Angeles producing his autobiographical television series The Creek . Joey is now a book editor living in New York City with her boyfriend, Christopher ( Jeremy Sisto ). Pacey has reopened the Icehouse Restaurant. Jen is a single mom living with Grams in New York and managing an art gallery in SoHo. And Jack is an English teacher at Capeside High, and is in a relationship with Doug, now sheriff of Capeside, though the latter is unwilling to publicly come out of the closet. Absent is Audrey who is singing backup for John Mayer , touring Europe, and has a boyfriend she dubs the 'anti-Pacey'. The five friends catch up over dinner; later, Joey ends up at Dawson’s house, like always. They catch up, and Joey spends the night because Dawson insists, while also leaving before he wakes up. During Gail's wedding, Jen collapses while dancing with Dawson and is sent to the hospital, where it is revealed that she is dying of heart failure . They all get turns to say goodbye to Jen, as it is her wish they are not sad and instead joke about the matter at hand. Later, Dawson helps Jen make a video for her infant daughter, asking her to never stop loving and dreaming and to believe in God because it is good to have something to believe in. Joey comforts him as he struggles to come to terms with Jen's fading health. As her dying wish, she begs Joey to stop running and put everyone out of their misery by making a choice between Dawson and Pacey, since they both are evidently still in love with her. Jack, whom Jen named godparent to her daughter Amy, insists on adopting Amy. Jen later passes away with Grams by her side. Jen’s death forces everyone to grow up and stop running. Doug tells Jack he's willing to spend his life with him and wants to help raise Amy. Pacey tells Joey that, despite his endless love for her, he feels like he is holding her back, as she has fulfilled her dreams of leaving Capeside, where he feels like he is destined to be stuck there. She tells him that she loves both him and Dawson in different ways and calls Dawson her soulmate. Before she can clarify, they are interrupted by Gail and then Bessie. Joey checks in on Dawson, who is lost in memories of Jen's first day on the Creek. They reconfirm the survival and significance of their love and vaguely defined relationship... then declare each other their soulmates. Joey tearfully tells Dawson she loves him, which he reciprocates. “You and me... always.” “Always.” EPILOGUE. Sometime later, it is revealed that Pacey and Joey are living together in New York, finally back together. They delightedly call Dawson after watching the season finale of his show. The three converse happily, apparently having reconciled their dynamic. Dawson tells them that he is going to be meeting his idol, Steven Spielberg , tomorrow, much to Pacey and Joey's delight. The three converse as the camera pans to a photograph of the three with Jen, and the show fades to footage of the \"Core Four\" on the beach all those years ago. In 2011, the whole two-part finale was ranked #16 on the TV Guide Network special, TV's Most Unforgettable Finales. Absent: Busy Philipps",
-          "image": {
-            "title": "Autobiographical sketch by Robert Mills",
-            "image_url": "https://ids.si.edu/ids/download?id=NPG-NPG_POB133_screen",
-            "source_url": "https://npg.si.edu/object/npg_NPG.POB133",
-            "unit": "NPG",
-            "credit": "National Portrait Gallery, Smithsonian Institution; gift of Richard Evans",
-            "keyword": "autobiographical"
-          }
         }
       ]
     }
@@ -3891,15 +3215,14 @@
       "url": "https://developer.nytimes.com/docs/archive-product/1/overview",
       "attribution": "Headlines from The New York Times, fetched via the NYT Archive API. Click through to read the full article on nytimes.com.",
       "terms_url": "https://developer.nytimes.com/terms",
-      "fetched_at": "2026-04-17T22:43:03Z"
+      "fetched_at": "2026-07-06T20:22:51Z"
     },
     "images": {
       "name": "Smithsonian Open Access",
       "url": "https://www.si.edu/openaccess",
       "license": "CC0 (public domain)",
       "attribution": "Images from the Smithsonian Open Access collection, dedicated to the public domain under CC0.",
-      "fetched_at": "2026-05-12T22:34:29Z",
-      "seed_strategy": "episode title (longest substantive word), themed fallback pool"
+      "fetched_at": "2026-04-17T22:43:04Z"
     }
   }
 }
