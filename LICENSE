@@ -1,0 +1,40 @@
+MIT License
+
+Copyright (c) 2026 brian-workconbrio
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Note on content and data
+-------------------------
+The MIT license above applies to the source code in this repository (the
+Python scripts and the HTML/CSS/JavaScript in docs/). It does NOT re-license
+the third-party content that this project aggregates and displays, each of
+which remains subject to its own terms:
+
+  - "Dawson's Creek" and related names, episode content, and imagery are the
+    property of their respective rights holders. This is a non-commercial
+    fan / learning project.
+  - Episode synopses sourced from Wikipedia are licensed CC BY-SA 3.0.
+  - Headlines and article metadata retrieved via The New York Times Archive
+    API are subject to the NYT API terms of service (non-commercial use,
+    with attribution).
+  - Images from the Smithsonian Open Access Collection are released under
+    CC0 (public domain).
